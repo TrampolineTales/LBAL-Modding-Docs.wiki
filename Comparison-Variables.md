@@ -10,6 +10,10 @@ The following is a list of every variable that can used in an effect comparison:
 | Multiple | b | Will return a value at runtime and be compared to `a` to see if the comparison is `true`. |
 | String | currency | If `a` is `"value"`, `"value_bonus"`, or `"value_multiplier"` then `a` returns the currency value of the specified currency.<br>Accepted Varaibles: `"reroll_token"`/`"removal_token"`/`"essence_token"` |
 | Bool | not_prev | If `true`, the symbol will only take its current variables into account. In other words, this effect will not apply retroactively. Is `false` by default. |
+| Bool | less_than | If `true`, the comparison will be considered `true` if `a` is less than `b`. |
+| Bool | less_than_eq | If `true`, the comparison will be considered `true` if `a` is less than or equal to `b`. |
+| Bool | greater_than | If `true`, the comparison will be considered `true` if `a` is greater than `b`. |
+| Bool | greater_than_eq | If `true`, the comparison will be considered `true` if `a` is greater than or equal to `b`. |
 
 Examples:
 
@@ -26,6 +30,8 @@ The following are variables that can be referenced in a comparison under the `"a
 | String | void_check | Returns `true` if a symbol is ever adjacent to 0 Empty symbols. Cannot be used on Items. |
 | String | destroyed |  |
 | String | removed |  |
+| String | type | Returns the `type` that the symbol or item is. |
+| String | groups | Returns the groups that the symbol or item belongs to. The comparison will be `true` if `b` is any of the groups. |
 | String | value | Returns the base value of the symbol/item. |
 | String | value_bonus | Returns the additive bonus value of the symbol. Cannot be used on Items. |
 | String | value_multiplier | Returns the multiplicative bonus value of the symbol. Cannot be used on Items. |
@@ -35,4 +41,6 @@ The following are variables that can be referenced in a comparison under the `"a
 | String | times_coins_given | Returns the total number of a symbol has given 1 coin or more. Cannot be used on Items. |
 | String | times_displayed | Returns the total number of times a symbol has been displayed. Cannot be used on Items. |
 | String | saved_value | A value that can be increased/decreased with other effects.<br>For example, Light Bulb uses this value to keep track of the number of times its given out a multiplier (with an effect not shown here).<br>It checks to destroy itself with the following comparison:<br>`					{"a": "saved_value", "b": 5, "greater_than_eq": true}`|
-| String | indestructible | Returns whether or not the symbol is indestructible |
+| String | indestructible | Returns whether or not the symbol is indestructible. Cannot be used on Items. |
+| String | grid_position_x | Returns the x position of the symbol, starts counting at 0. Cannot be used on Items. |
+| String | grid_position_y | Returns the y position of the symbol, starts counting at 0. Cannot be used on Items. |
