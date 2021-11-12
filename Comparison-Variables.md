@@ -29,3 +29,7 @@ The following are variables that can be referenced in a comparison under the `"a
 | String | value_multiplier | Returns the multiplicative bonus value of the symbol. Cannot be used on Items. |
 | String | permanent_bonus | Returns the permanent additive bonus value of the symbol. Cannot be used on Items. |
 | String | permanent_multiplier | Returns the permanent multiplicative bonus value of the symbol. Cannot be used on Items. |
+| String | coins_earned | Returns the total number of coins a symbol has earned. Cannot be used on Items. |
+| String | times_coins_given | Returns the total number of a symbol has given 1 coin or more. Cannot be used on Items. |
+| String | times_displayed | Returns the total number of times a symbol has been displayed. Cannot be used on Items. |
+| String | saved_value | A value that can be increased/decreased with other effects.<br>For example, Light Bulb uses this value to keep track of the number of times its given out a multiplier (with an effect not shown here).<br>It checks to destroy itself with the following comparison:<br>`					{"a": "saved_value", "b": 5, "greater_than_eq": true}`|
