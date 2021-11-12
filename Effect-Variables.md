@@ -7,8 +7,6 @@ The following is a list of every variable that can used in a symbol/item effect:
 | Array | comparisons | An array of Dictionaries that must be true for the effect to trigger. |
 | String | value_to_change | The variable to modify with `diff` when the effect triggers. |
 | Multiple | diff | The value to modify `value_to_change` with when the effect triggers. |
-| Multiple | diff | The value to modify `value_to_change` with when the effect triggers. |
-| Bool | diff | `true` if an effect should have its `diff` multiplied in relation to `capsule_machine` and `capsule_machine_essence`. |
 | String | anim | Determines the type of animation that the symbols will use.<br>Accepted Variables: `"circle"`/`"rotate"`/`"bounce"`/`"shake"` |
 | String | anim_targets | Determines which symbols will animate when the effect triggers if the `anim` variable is not `null`.<br>`"all_adjacent_symbols"` for every adjacent symbol (including the triggering symbol).<br>`"adjacent_symbol"` for the affected symbol and the triggering symbol.<br>`null` for just the triggering symbol. |
 | Dictionary | rarity_mod | A Dictionary of multipliers that affect symbol/item rarity.<br>Example: `"rarity_mod": {"symbols": {"uncommon": 0.5}, {"items": "very_rare": 3}}`<br>This will make Uncommon Symbols 0.5x as likely to appear, and Very Rare items 3x as likely to appear. |
@@ -17,5 +15,6 @@ The following is a list of every variable that can used in a symbol/item effect:
 | Array | required_destroyed_items | An Array of Strings of items that must have been destroyed this game for the effect to trigger. |
 | Array | forbidden_items | An Array of Strings of items that cannot be in the player's inventory for the effect to trigger. |
 | Array | forbidden_destroyed_items | An Array of Strings of items that cannot have been destroyed this game for the effect to trigger. |
+| Bool | capsule_effect | `true` if an effect should have its `diff` multiplied in relation to `capsule_machine` and `capsule_machine_essence`. |
 | String | item_to_destroy | The type of item to destroy if the effect triggers. |
 | Array | tiles_to_add | An Array of symbols to add when the effect triggers.<br>Example: `"tiles_to_add": [{"type": "apple"}, {"type": "apple"}, {"group": "gem", "min_rarity": "rare"}, {"group": "hex"}]`<br>This will make add 2 Apples, a symbol with the group of Gem with the Rarity of Rare or better, and and a symbol with the group of Hex when the effect triggers. |
