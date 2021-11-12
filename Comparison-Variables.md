@@ -28,8 +28,8 @@ The following are variables that can be referenced in a comparison under the `"a
 | ----------- | ----------- | ----------- |
 | Dictionary | counted_symbols | Returns the total number of displayed symbols (of the specified type) at runtime.<br>Example: `{"a": {"counted_symbols": "coin"}, "b": 5, "greater_than": true}`<br>This comparison will be considered `true` if there are at least 5 displayed Coin symbols. |
 | String | void_check | Returns `true` if a symbol is ever adjacent to 0 Empty symbols. Cannot be used on Items. |
-| String | destroyed |  |
-| String | removed |  |
+| String | destroyed | Returns `true` if a symbol was destroyed this spin. |
+| String | removed | Returns `true` if a symbol was removed this spin. |
 | String | type | Returns the `type` that the symbol or item is. |
 | String | groups | Returns the groups that the symbol or item belongs to. The comparison will be `true` if `b` is any of the groups. |
 | String | value | Returns the base value of the symbol/item. |
