@@ -1,0 +1,25 @@
+# Modding Variables
+
+The following is a list of every variable that can be modified in a mod's script file:
+
+## Required Variables
+
+| Type | Variable | Notes |
+| ----------- | ----------- | ----------- |
+| String | mod_type | Accepted Variables: `symbol/item/existing_symbol/existing_item` |
+| String | type | An identifier for your symbol or item. Make sure this is unique from your other mods! |
+| String | display_name | The name of the mod that is displayed to the player.<br>Does not have to match the `type` variable. |
+| int | value | The base number of coins that a symbol/item will give each spin (without any effects). |
+| String | description | The name of the description of the mod's effects that are displayed to the player. |
+| Array | values | Base values that can be accessed within `effects` and/or `description`.<br>If you don't mind hard-coding your variables, you can ignore this. |
+| Array | groups | The groups that an item or symbol belongs to for the purpose of `effects` and `description`. |
+| Array | sfx | The base names of sound effects that can be played when a symbol animates. |
+| Array | effects | The array of effects that make up the logic of the symbol/item. |
+
+## Optional Variables
+| Type | Variable | Notes |
+| ----------- | ----------- | ----------- |
+| Bool | inherit_effects | For an `existing_symbol` or `existing_item`.<br>If `true`, the mod will have the effects of the base symbol/item. If `false`, the mod will not have any of the effects of the base symbol/item. |
+| Bool | inherit_art | For an `existing_symbol` or `existing_item`.<br>If `true`, the mod will not look in the `/art` directory for its Sprite. If `false`, the mod will. |
+| Dictionary | localized_names | Will replace the `display_name` if the game is played in a supported language.<br>Accepted Variables: `en/pt_BR/zh/ru/fr/it/de/es_ES/da_DK/ja/ko/zh_TW/es/pl`<br>(English/Brazilian-Portuguese/Simplified Chinese/Russian/French/Italian/German/Spain-Spanish/Danish/Japanese/Korean/Traditional Chinese/LatAm-Spanish/Polish)<br>Example: `localized_names = {"en": "Ninja and Mouse", "pt_BR": "Ninja e Rato", "zh: "忍者和老鼠", "ru": Ниндзя и мышь"}` |
+| Dictionary | localized_description | Will replace the `description` if the game is played in a supported language.<br>Supports the same variables and functions the same as `localized_names`. |
