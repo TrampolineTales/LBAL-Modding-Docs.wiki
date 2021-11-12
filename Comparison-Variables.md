@@ -1,5 +1,3 @@
-# **UNDER CONSTRUCTION - NOT A COMPLETE LIST**
-
 # Comparison Variables
 
 The following is a list of every variable that can used in an effect comparison:
