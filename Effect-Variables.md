@@ -1,3 +1,5 @@
+# **UNDER CONSTRUCTION - NOT A COMPLETE LIST**
+
 # Effect Variables
 
 The following is a list of every variable that can used in a symbol/item effect:
