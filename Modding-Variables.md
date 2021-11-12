@@ -7,7 +7,7 @@ The following is a list of every variable that can be modified in a mod's script
 | Type | Variable | Notes |
 | ----------- | ----------- | ----------- |
 | String | mod_type | Accepted Variables: `"symbol"/"item"/"existing_symbol"/"existing_item"` |
-| String | type | An identifier for your symbol or item. Make sure this is unique from your other mods! |
+| String | type | An identifier for your symbol or item. Make sure this is unique from your other mods!<br>If you assign `mod_type` to `"existing_symbol"` or `"existing_item"`, this value HAS to be the type of the symbol/item you're modifying/replacing |
 | String | display_name | The name of the mod that is displayed to the player.<br>Does not have to match the `type` variable. |
 | int | value | The base number of coins that a symbol/item will give each spin (without any effects). |
 | String | description | The name of the description of the mod's effects that are displayed to the player. |
