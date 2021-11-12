@@ -35,3 +35,4 @@ The following are variables that can be referenced in a comparison under the `"a
 | String | times_coins_given | Returns the total number of a symbol has given 1 coin or more. Cannot be used on Items. |
 | String | times_displayed | Returns the total number of times a symbol has been displayed. Cannot be used on Items. |
 | String | saved_value | A value that can be increased/decreased with other effects.<br>For example, Light Bulb uses this value to keep track of the number of times its given out a multiplier (with an effect not shown here).<br>It checks to destroy itself with the following comparison:<br>`					{"a": "saved_value", "b": 5, "greater_than_eq": true}`|
+| String | indestructible | Returns whether or not the symbol is indestructible |
