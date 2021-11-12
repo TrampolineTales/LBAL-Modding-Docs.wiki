@@ -18,4 +18,4 @@ The following is a list of every variable that can used in a symbol/item effect:
 | Bool | capsule_effect | `true` if an effect should have its `diff` multiplied in relation to `capsule_machine` and `capsule_machine_essence`. |
 | String | item_to_destroy | The type of item to destroy if the effect triggers. |
 | Array | tiles_to_add | An Array of symbols to add when the effect triggers.<br>Example: `"tiles_to_add": [{"type": "apple"}, {"type": "apple"}, {"group": "gem", "min_rarity": "rare"}, {"group": "hex"}]`<br>This will make add 2 Apples, a symbol with the group of Gem with the Rarity of Rare or better, and and a symbol with the group of Hex when the effect triggers. |
-| Array | items_to_add |
+| Array | items_to_add | An Array of items to add when the effect triggers. |
