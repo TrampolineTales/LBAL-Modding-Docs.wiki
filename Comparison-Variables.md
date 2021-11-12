@@ -4,8 +4,10 @@ The following is a list of every variable that can used in an effect comparison:
 
 | Type | Variable | Notes |
 | ----------- | ----------- | ----------- |
-| Multiple | a | Will be replaced with a value at runtime and compared to `b` to see if the comparison is `true`. |
-| Multiple | b | Will be replaced with a value at runtime and compared to `a` to see if the comparison is `true`. |
+| Multiple | a | Will return a value at runtime and be compared to `b` to see if the comparison is `true`. |
+| Multiple | b | Will return a value at runtime and be compared to `a` to see if the comparison is `true`. |
+| String | currency | If `a` is `"value"`, `"value_bonus"`, or `"value_multiplier"` then `a` returns the currency value of the specified currency.<br>Accepted Varaibles: `"reroll_token"`/`"removal_token"`/`"essence_token"` |
+| Bool | not_prev | If `true`, the symbol will only take its current variables into account. In other words, this effect will not apply retroactively. Is `false` by default. |
 
 Examples:
 
@@ -18,12 +20,12 @@ The following are variables that can be referenced in a comparison under the `"a
 
 | Type | Variable | Notes |
 | ----------- | ----------- | ----------- |
-| Dictionary | counted_symbols | Becomes equal to the total number of displayed symbols (of the specified type) at runtime.<br>Example: `{"a": {"counted_symbols": "coin"}, "b": 5, "greater_than": true}`<br>This comparison will be considered `true` if there are at least 5 displayed Coin symbols. |
-| String | void_check | Becomes true if a symbol is ever adjacent to 0 Empty symbols. Cannot be used on Items. |
-| String | spins_left | Becomes the total number of spins left before rent is due. |
-| String | spins_left | Becomes the total number of spins left before rent is due. |
-| String | spins_left | Becomes the total number of spins left before rent is due. |
-| String | spins_left | Becomes the total number of spins left before rent is due. |
-| String | spins_left | Becomes the total number of spins left before rent is due. |
-| String | spins_left | Becomes the total number of spins left before rent is due. |
-| String | spins_left | Becomes the total number of spins left before rent is due. |
+| Dictionary | counted_symbols | Returns the total number of displayed symbols (of the specified type) at runtime.<br>Example: `{"a": {"counted_symbols": "coin"}, "b": 5, "greater_than": true}`<br>This comparison will be considered `true` if there are at least 5 displayed Coin symbols. |
+| String | void_check | Returns `true` if a symbol is ever adjacent to 0 Empty symbols. Cannot be used on Items. |
+| String | destroyed |  |
+| String | removed |  |
+| String | value | Returns the base value of the symbol/item. |
+| String | value_bonus | Returns the additive bonus value of the symbol. Cannot be used on Items. |
+| String | value_multiplier | Returns the multiplicative bonus value of the symbol. Cannot be used on Items. |
+| String | permanent_bonus | Returns the permanent additive bonus value of the symbol. Cannot be used on Items. |
+| String | permanent_multiplier | Returns the permanent multiplicative bonus value of the symbol. Cannot be used on Items. |
