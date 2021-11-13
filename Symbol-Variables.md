@@ -15,3 +15,4 @@ The following is a list of every variable that can be modified with `value_to_ch
 | Bool | indestructible | The symbol cannot be destroyed if this is `true`. |
 | Int | extra_symbol_choices | The total additional symbol choices that appear after a spin if this symbol is displayed. |
 | Int | extra_item_choices | The total additional item choices that appear after a spin if this symbol is displayed. |
+| Int | spins_left | Modifying this variable will increase or decrease the total numbers of spins left before rent is due. |
