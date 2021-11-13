@@ -1,11 +1,13 @@
-# Effect Variables
+# Effects
 
-The following is a list of every variable that can used in a symbol/item effect:
+Effects are Dictionaries that are assigned to Symbols and Items and trigger each spin if all of the [comparisons](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Comparisons) return `true`.
+
+### Effect Variables:
 
 | Type | Variable | Notes |
 | ----------- | ----------- | ----------- |
-| Array | comparisons | An array of Dictionaries that must be true for the effect to trigger. |
-| String |  effect_type | Determines multiple properties of the effect and which symbols or items the affect is added to.<br>Accepted Variables: `"self"`/`"adjacent_symbols"`/`"rand_adjacent_symbol"`/`"symbols"`/`"spend_removal_token"`/`"spend_reroll_tokens"`/`"skip"`.<br>Defaults to `"self"`.  |
+| Array | [comparisons](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Comparisons) | An Array of Dictionaries that must be true for the effect to trigger. |
+| String | [effect_type](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Effect-Types) | Determines multiple properties of the effect and which symbols or items the affect is added to.<br>Accepted Variables: `"self"`/`"adjacent_symbols"`/`"rand_adjacent_symbol"`/`"symbols"`/`"spend_removal_token"`/`"spend_reroll_tokens"`/`"skip"`.<br>Defaults to `"self"`.  |
 | String | value_to_change | The variable to modify with `diff` when the effect triggers. |
 | Multiple | diff | The value to modify `value_to_change` with when the effect triggers. |
 | String | anim | Determines the type of animation that the symbols will use.<br>Accepted Variables: `"circle"`/`"rotate"`/`"bounce"`/`"shake"` |
