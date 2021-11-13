@@ -1,8 +1,10 @@
 # Comparisons
 
-Comparisons are used to determine if an effect will trigger or not. If every comparison returns `true` (or if there are no comparisons in the Array) the effect will trigger.
+Comparisons are used to determine if an effect will trigger or not.
 
-The following is a list of every variable that can used in an effect comparison:
+If every comparison returns `true` (or if there are no comparisons in the Array) the effect will trigger.
+
+### Comparison Variables:
 
 | Type | Variable | Notes |
 | ----------- | ----------- | ----------- |
