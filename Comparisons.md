@@ -29,20 +29,21 @@ The following are variables that can be referenced in a comparison under the `"a
 | Type | Variable | Notes |
 | ----------- | ----------- | ----------- |
 | Dictionary | counted_symbols | Returns the total number of displayed symbols (of the specified type) at runtime.<br>Example: `{"a": {"counted_symbols": "coin"}, "b": 5, "greater_than": true}`<br>This comparison will be considered `true` if there are at least 5 displayed Coin symbols. |
-| String | void_check | Returns `true` if a symbol is ever adjacent to 0 Empty symbols. Cannot be used on Items. |
-| String | destroyed | Returns `true` if a symbol was destroyed this spin. |
-| String | removed | Returns `true` if a symbol was removed this spin. |
+| Bool | void_check | Returns `true` if a symbol is ever adjacent to 0 Empty symbols. Cannot be used on Items. |
+| Bool | destroyed | Returns `true` if a symbol was destroyed this spin. |
+| Bool | removed | Returns `true` if a symbol was removed this spin. |
 | String | type | Returns the `type` that the symbol or item is. |
 | String | groups | Returns the groups that the symbol or item belongs to. The comparison will be `true` if `b` is any of the groups. |
-| String | value | Returns the base value of the symbol/item. |
-| String | value_bonus | Returns the additive bonus value of the symbol. Cannot be used on Items. |
-| String | value_multiplier | Returns the multiplicative bonus value of the symbol. Cannot be used on Items. |
-| String | permanent_bonus | Returns the permanent additive bonus value of the symbol. Cannot be used on Items. |
-| String | permanent_multiplier | Returns the permanent multiplicative bonus value of the symbol. Cannot be used on Items. |
-| String | coins_earned | Returns the total number of coins a symbol has earned. Cannot be used on Items. |
-| String | times_coins_given | Returns the total number of a symbol has given 1 coin or more. Cannot be used on Items. |
-| String | times_displayed | Returns the total number of times a symbol has been displayed. Cannot be used on Items. |
-| String | saved_value | A value that can be increased/decreased with other effects.<br>For example, Light Bulb uses this value to keep track of the number of times its given out a multiplier (with an effect not shown here).<br>It checks to destroy itself with the following comparison:<br>`					{"a": "saved_value", "b": 5, "greater_than_eq": true}`|
-| String | indestructible | Returns whether or not the symbol is indestructible. Cannot be used on Items. |
-| String | grid_position_x | Returns the x position of the symbol, starts counting at 0. Cannot be used on Items. |
-| String | grid_position_y | Returns the y position of the symbol, starts counting at 0. Cannot be used on Items. |
+| Int | value | Returns the base value of the symbol/item. |
+| Int | value_bonus | Returns the additive bonus value of the symbol. Cannot be used on Items. |
+| Float | value_multiplier | Returns the multiplicative bonus value of the symbol. Cannot be used on Items. |
+| Int | permanent_bonus | Returns the permanent additive bonus value of the symbol. Cannot be used on Items. |
+| Float | permanent_multiplier | Returns the permanent multiplicative bonus value of the symbol. Cannot be used on Items. |
+| Int | coins_earned | Returns the total number of coins a symbol has earned. Cannot be used on Items. |
+| Int | times_coins_given | Returns the total number of a symbol has given 1 coin or more. Cannot be used on Items. |
+| Int | times_displayed | Returns the total number of times a symbol has been displayed. Cannot be used on Items. |
+| Int | saved_value | A value that can be increased/decreased with other effects.<br>For example, Light Bulb uses this value to keep track of the number of times its given out a multiplier (with an effect not shown here).<br>It checks to destroy itself with the following comparison:<br>`					{"a": "saved_value", "b": 5, "greater_than_eq": true}`|
+| Bool| indestructible | Returns whether or not the symbol is indestructible. Cannot be used on Items. |
+| Int | grid_position_x | Returns the x position of the symbol, starts counting at 0. Cannot be used on Items. |
+| Int | grid_position_y | Returns the y position of the symbol, starts counting at 0. Cannot be used on Items. |
+| Int | multiple_of | Checks if the end-of-spin coins gained is a multiple of `b`. If so, the comparison returns `true`. |
