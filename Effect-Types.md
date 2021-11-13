@@ -13,3 +13,4 @@ Every effect can has an `effect_type` variable which can greatly modify how the 
 | `"spend_removal_token"` | The effect triggers whenever a Removal Token is spent. Ignores comparisons. |
 | `"spend_reroll_token"` | The effect triggers whenever a Reroll Token is spent. Ignores comparisons. |
 | `"skip"` | The effect triggers whenever the player skips an item or symbol choice. Ignores comparisons. |
+| `"reverse_adjacent_symbol"` | Adjacent symbols apply the effect to the originating symbol if they fall under the `"reverse_groups"` or `"reverse_type"`. |
