@@ -23,3 +23,5 @@ Effects are Dictionaries that are assigned to Symbols and Items and trigger each
 | String | item_to_destroy | The type of item to destroy if the effect triggers. |
 | Array | tiles_to_add | An Array of symbols to add when the effect triggers.<br>Example: `"tiles_to_add": [{"type": "apple"}, {"type": "apple"}, {"group": "gem", "min_rarity": "rare"}, {"group": "hex"}]`<br>This will make add 2 Apples, a symbol with the group of Gem with the Rarity of Rare or better, and and a symbol with the group of Hex when the effect triggers.<br>If you want to get a random previously destroyed symbol (like Time Capsule), add a string equal to "prev_destroyed_symbol" where you would normally put a dictionary. |
 | Array | items_to_add | An Array of items to add when the effect triggers. |
+| Array | reverse_groups | An Array of groups to be checked if the `effect_type` is `"reverse_adjacent_symbol"`. Checks if the adjacent symbol belongs to any of the groups. |
+| String | reverse_type | A type to be checked if the `effect_type` is `"reverse_adjacent_symbol"`. Checks if the adjacent symbol is the same type. |
