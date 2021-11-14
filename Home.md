@@ -20,4 +20,6 @@ The modding API do not currently support every variable and effect that the base
 
 ## Where should I start?
 
-* Under construction
+### Read the tutorials:
+
+1. [Tutorial: Getting Started](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Tutorial:-Getting-started)
