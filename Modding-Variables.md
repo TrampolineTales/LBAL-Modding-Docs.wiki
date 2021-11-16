@@ -27,5 +27,5 @@ The following is a list of every variable that can be modified in a mod's script
 | Bool | manually_destroyable | If `true`, the item can be manually destroyed by the player. Item-exclusive. |
 | Bool | can_be_destroyed_before_rent | If `true`, the item can be manually destroyed by the player on the prompt before paying rent. Item-exclusive.
 | Bool | skip_rent_on_destroy | If `true`, the item allows the player to skip a rent payment if destroyed in the email prompt when rent is due. Doesn't do anything if `can_be_destroyed_before_rent` is `false`. Item-exclusive.
-| Array | [symbol_triggers]() | An array of dictionaries which determine if an item's `symbol_trigger` variable is `true` this spin. Item-exclusive.
+| Array | [symbol_triggers]() | An Array of dictionaries which determine if an item's `symbol_trigger` variable is `true` this spin. Item-exclusive.
 | Dictionary | [value_text]() | Determines what is displayed for a symbol or item's reminder text.
