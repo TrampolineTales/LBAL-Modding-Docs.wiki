@@ -18,7 +18,7 @@ This will create a blank Mod for us that we can view by pressing the **Open Mod 
 
 (At this point, we can close the Uploader application for the time being)
 
-Find folder that we created (**My Cool Mod** by default) and rename it to anything you'd like. This folder will contain all the files we'll be uploading to the Steam Workshop so other players can enjoy our Mod!
+Find that folder that we created (**My Cool Mod** by default). This folder will contain all the files we'll be uploading to the Steam Workshop so other players can enjoy our Mod!
 
 In the next tutorial, we'll make a basic custom symbol:
 
