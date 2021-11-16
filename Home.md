@@ -23,3 +23,5 @@ The modding API do not currently support every variable and effect that the base
 ### Read the tutorials:
 
 1. [Tutorial: Getting Started](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Tutorial:-Getting-started)
+2. [Tutorial: Making a Custom Symbol](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Tutorial:-Making-a-Custom-Symbol)
+3. [Tutorial: Testing in the Sandbox](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Tutorial:-Testing-in-the-Sandbox)
