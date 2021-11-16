@@ -46,4 +46,4 @@ By default, the symbol's texture will be a pink question mark. We'll create some
 
 In the next tutorial, we'll make our Cool Symbol destroy some of those Coin symbols:
 
-[Tutorial: Effects]()
+[Tutorial: Effects](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Tutorial:-Effects)
