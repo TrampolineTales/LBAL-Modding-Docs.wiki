@@ -46,4 +46,5 @@ The following are variables that can be referenced in a comparison under the `"a
 | Bool| indestructible | Returns whether or not the symbol is indestructible. Cannot be used on Items. |
 | Int | grid_position_x | Returns the x position of the symbol, starts counting at 0. Cannot be used on Items. |
 | Int | grid_position_y | Returns the y position of the symbol, starts counting at 0. Cannot be used on Items. |
+| Int | hotfix_num | Returns the total number of hotfixes the game has received since the last Content Patch. |
 | Int | multiple_of | Checks if the end-of-spin coins gained is a multiple of `b`. If so, the comparison returns `true`. |
