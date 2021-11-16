@@ -52,4 +52,4 @@ After saving our script file, we'll test our symbol in the Sandbox to make sure 
 
 We'll demonstrate how to do that in the next tutorial:
 
-[Tutorial: Testing in the Sandbox]()
+[Tutorial: Testing in the Sandbox](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Tutorial:-Testing-in-the-Sandbox)
