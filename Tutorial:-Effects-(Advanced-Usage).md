@@ -86,7 +86,7 @@ To keep things simple, we'll refer to the value that will replace the Dictionary
 
 `X` starts at 0 by default, but this can be changed if we add a `"starting_value"` key to our Dictionary. The value of `X` will become equal to the `"starting_value"` at the start of our calculations.
 
-`X` then looks at the series of Dictionaries in the `"var_math"` Array, which need to be single key/value pairs, where the key is `"+"`, `"-"`, `"*"`, or `"/"`. In order, these keys correspond to addition, subtraction, multiplication, and division.
+`X` then looks at the series of Dictionaries in the `"var_math"` Array, which need to have a key/value pair, where the key is `"+"`, `"-"`, `"*"`, or `"/"`. In order, these keys correspond to addition, subtraction, multiplication, and division.
 
 In this instance, since the key is `"+"`, whatever the value of `times_displayed` is on Cool Symbol is added to `X`.
 
