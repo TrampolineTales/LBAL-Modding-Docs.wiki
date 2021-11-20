@@ -27,3 +27,4 @@ The modding API do not currently support every variable and effect that the base
 3. [Tutorial: Testing in the Sandbox](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Tutorial:-Testing-in-the-Sandbox)
 4. [Tutorial: Effects](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Tutorial:-Effects)
 5. [Tutorial: Effects (Advanced Usage)](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Tutorial:-Effects-(Advanced-Usage))
+6. [Tutorial: Value Text](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Tutorial:-Value-Text)
