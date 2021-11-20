@@ -125,4 +125,4 @@ func _init():
 
 In the next tutorial, we'll go over how to add reminder text to Cool Symbol:
 
-[Tutorial: Value Text]()
+[Tutorial: Value Text](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Tutorial:-Value-Text)
