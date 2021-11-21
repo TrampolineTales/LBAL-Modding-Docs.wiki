@@ -10,7 +10,7 @@ The following is a list of every variable that can be modified in a mod's script
 | String | type | An identifier for your symbol or item. Make sure this is unique from your other mods!<br>If you assign `mod_type` to `"existing_symbol"` or `"existing_item"`, this value HAS to be the type of the symbol/item you're modifying/replacing |
 | String | display_name | The name of the mod that is displayed to the player.<br>Does not have to match the `type` variable. |
 | Int | value | The base number of coins that a symbol/item will give each spin (without any effects). |
-| String | description | The name of the description of the mod's effects that are displayed to the player. |
+| String | description | The description of the mod's effects that are displayed to the player. |
 | String | rarity | Accepted Variables: `"common"/"uncommon"/"rare"/"very_rare"/"essence"/"none"` |
 | Array | values | Base values that can be accessed within `effects` and/or `description`.<br>If you don't mind hard-coding your variables, you can ignore this. |
 | Array | groups | The groups that an item or symbol belongs to for the purpose of `effects` and `description`. |
@@ -20,7 +20,7 @@ The following is a list of every variable that can be modified in a mod's script
 ## Optional Variables
 | Type | Variable | Notes |
 | ----------- | ----------- | ----------- |
-| Bool | inherit_effects | For an `existing_symbol` or `existing_item`.<br>If `true`, the mod will have the effects of the base symbol/item (Any additional effects in the `effects` Array will be appended). If `false`, the mod will not have any of the effects of the base symbol/item. |
+| Bool | inherit_effects | For an `existing_symbol` or `existing_item`.<br>If `true`, the mod will have the effects of the base symbol/item (Any additional effects in the `effects` Array will be appended) and the mod will append the contents of `description` to the base symbol/item's description. If `false`, the mod will not have any of the effects of the base symbol/item. |
 | Bool | inherit_art | For an `existing_symbol` or `existing_item`.<br>If `true`, the mod will not look in the `/art` directory for its Sprite. If `false`, the mod will. |
 | Bool | inherit_groups | For an `existing_symbol` or `existing_item`.<br>If `true`, the mod will have the groups of the base symbol/item (Any additional effects in the `groups` Array will be appended). If `false`, the mod will not have any of the groups of the base symbol/item. |
 | Dictionary | localized_names | Will replace the `display_name` if the game is played in a supported language.<br>Accepted Variables: `"en"/"pt_BR"/"zh"/"ru"/"fr"/"it"/"de"/"es_ES"/"da_DK"/"ja"/"ko"/"zh_TW"/"es"/"pl"`<br>(English/Brazilian-Portuguese/Simplified Chinese/Russian/French/Italian/German/Spain-Spanish/Danish/Japanese/Korean/Traditional Chinese/LatAm-Spanish/Polish)<br>Example: `localized_names = {"en": "Ninja and Mouse", "pt_BR": "Ninja e Rato", "zh: "忍者和老鼠", "ru": Ниндзя и мышь"}` |
