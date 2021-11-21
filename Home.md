@@ -22,9 +22,15 @@ The modding API do not currently support every variable and effect that the base
 
 ### Read the tutorials:
 
-1. [Tutorial: Getting Started](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Tutorial:-Getting-started)
-2. [Tutorial: Making a Custom Symbol](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Tutorial:-Making-a-Custom-Symbol)
-3. [Tutorial: Testing in the Sandbox](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Tutorial:-Testing-in-the-Sandbox)
-4. [Tutorial: Effects](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Tutorial:-Effects)
-5. [Tutorial: Effects (Advanced Usage)](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Tutorial:-Effects-(Advanced-Usage))
-6. [Tutorial: Value Text](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Tutorial:-Value-Text)
+#### Tutorial Series 1: Basic Modding Concepts:
+
+1. [Getting Started](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Tutorial-1.1:-Getting-Started)
+2. [Making a Custom Symbol](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Tutorial-1.2:-Making-a-Custom-Symbol)
+3. [Testing in the Sandbox](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Tutorial-1.3:-Testing-in-the-Sandbox)
+4. [Effects](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Tutorial-1.4:-Effects)
+5. [Effects (Advanced Usage)](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Tutorial-1.5:-Effects-(Advanced-Usage))
+6. [Value Text](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Tutorial-1.6:-Value-Text)
+
+#### Making a Mod (From Idea to Upload):
+
+1. 
