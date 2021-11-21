@@ -28,7 +28,7 @@ The following are variables that can be referenced in a comparison under the `"a
 
 | Type | Variable | Notes |
 | ----------- | ----------- | ----------- |
-| Dictionary | counted_symbols | Returns the total number of displayed symbols (of the specified type) at runtime.<br>Example: `{"a": {"counted_symbols": "coin"}, "b": 5, "greater_than": true}`<br>This comparison will be considered `true` if there are at least 5 displayed Coin symbols.<br>Symbols with the group `"eachother"` will have their `counted_symbols` value reduced by 1. |
+| Dictionary | counted_symbols | Returns the total number of displayed symbols (of the specified type) at runtime.<br>Example: `{"a": {"counted_symbols": "coin"}, "b": 5, "greater_than": true}`<br>This comparison will be considered `true` if there are at least 5 displayed Coin symbols.<br>Symbols with the group `"eachother"` will have their `counted_symbols` value reduced by 1 (but will not be less than 0). |
 | Bool | void_check | Returns `true` if a symbol is ever adjacent to 0 Empty symbols. Cannot be used on Items. |
 | Bool | destroyed | Returns `true` if a symbol was destroyed this spin. |
 | Bool | removed | Returns `true` if a symbol was removed this spin. |
