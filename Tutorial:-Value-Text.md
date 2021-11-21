@@ -84,6 +84,6 @@ func _init():
 
 The `2` is added via `value_text`, the `3x` is added via the 4th effect in `effects` (`{"value_to_change": "permanent_multiplier", "anim": "shake", "diff": {"starting_value": 2, "var_math": [{"+": "times_displayed"}]}}`).
 
-In the next tutorial, we'll go over how make a symbol interact with an item, and visa-versa:
+Now that we've got a decent idea of how to modify a mod's script file, we're ready to move on to the next set of tutorials!
 
-[Tutorial: Symbol & Item Interactions]()
+[Making a Mod - Pt. 1 - Modding Variables]()
