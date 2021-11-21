@@ -22,4 +22,4 @@ Find that folder that we created (**My Cool Mod** by default). This folder will 
 
 In the next tutorial, we'll make a basic custom symbol:
 
-[Tutorial: Making a Custom Symbol](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Tutorial:-Making-a-Custom-Symbol)
+[Tutorial: Making a Custom Symbol](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Tutorial-1.2:-Making-a-Custom-Symbol)
