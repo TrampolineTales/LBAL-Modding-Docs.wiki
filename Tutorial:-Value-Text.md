@@ -44,7 +44,7 @@ Let's break this down.
 
 The `"color"` variable has to be a string. It either needs to be a six-character hex code (`"color": "FF0000"` would be red, for example) or one of the modifiable colors in the settings.
 
-The full list of modifiable color identifiers can be found on this page: [Color Index]().
+The full list of modifiable color identifiers can be found on this page: [Color Index](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Color-Index).
 
 Using a modifiable color identifier is highly recommended and good practice. Many players modify their reminder text colors to make the contrast easier on the eyes, so forcing, say, `"color": "FFFFFF"` on a player is highly discouraged.
 
