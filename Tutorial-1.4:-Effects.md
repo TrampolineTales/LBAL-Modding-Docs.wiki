@@ -78,4 +78,4 @@ If we test this symbol in the Sandbox, we'll see that it destroys all the adjace
 
 In the next tutorial, we'll add some fancy effects to our Cool Symbol:
 
-[Tutorial: Effects (Advanced Usage)](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Tutorial:-Effects-(Advanced-Usage))
+[Tutorial: Effects (Advanced Usage)](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Tutorial-1.5:-Effects-(Advanced-Usage))
