@@ -84,6 +84,6 @@ func _init():
 
 The `2` is added via `value_text`, the `3x` is added via the 4th effect in `effects` (`{"value_to_change": "permanent_multiplier", "anim": "shake", "diff": {"starting_value": 2, "var_math": [{"+": "times_displayed"}]}}`).
 
-In the next tutorial, we'll go over how to add a description to Cool Symbol:
+In the next tutorial, we'll go over how to add a description to a symbol:
 
 [Tutorial: Descriptions]()
