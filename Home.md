@@ -31,6 +31,6 @@ The modding API do not currently support every variable and effect that the base
 5. [Effects (Advanced Usage)](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Tutorial-1.5:-Effects-(Advanced-Usage))
 6. [Value Text](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Tutorial-1.6:-Value-Text)
 
-#### Making a Mod (From Idea to Upload):
+#### Tutorial Series 2: Making a Mod (From Idea to Upload):
 
-1. 
+1. [Modding Variables](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Tutorial-2.1:-Modding-Variables)
