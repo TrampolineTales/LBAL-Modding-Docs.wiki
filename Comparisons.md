@@ -16,6 +16,7 @@ If every comparison returns `true` (or if there are no comparisons in the Array)
 | Bool | less_than_eq | If `true`, the comparison will be considered `true` if `a` is less than or equal to `b`. |
 | Bool | greater_than | If `true`, the comparison will be considered `true` if `a` is greater than `b`. |
 | Bool | greater_than_eq | If `true`, the comparison will be considered `true` if `a` is greater than or equal to `b`. |
+| Bool | target_self | If `true`, the `"a"` variable will check for replacement variables on the originating symbol/item. Useful if the effect containing this Dictionary is applied to a symbol/item other than the originating one. |
 
 Examples:
 
