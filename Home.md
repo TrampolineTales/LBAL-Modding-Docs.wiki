@@ -33,4 +33,4 @@ The modding API do not currently support every variable and effect that the base
 
 #### Tutorial Series 2: Making a Mod (From Idea to Upload):
 
-1. [Modding Variables](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Tutorial-2.1:-Modding-Variables)
+1. [Descriptions](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Tutorial-2.1:-Descriptions)
