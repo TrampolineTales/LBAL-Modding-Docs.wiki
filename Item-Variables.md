@@ -1,6 +1,6 @@
 # Item Variables
 
-The following is a list of every variable that can be modified with `value_to_change` in a symbol effect:
+The following is a list of every variable that can be modified with `value_to_change` in an item effect:
 
 | Type | Variable | Notes |
 | ----------- | ----------- | ----------- |
