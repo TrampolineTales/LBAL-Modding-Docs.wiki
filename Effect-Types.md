@@ -10,7 +10,7 @@ Every effect can has an `effect_type` variable which can greatly modify how the 
 | `"adjacent_symbols"` | The effect is applied to all adjacent symbols. The effect IS NOT applied to the symbol itself. Cannot be used on items. |
 | `"rand_adjacent_symbol"` | The effect is applied to a random adjacent symbol. Cannot be used on items. |
 | `"symbols"` | The effect is applied to all symbols that appear during a spin. Item-exclusive. |
-| `"spend_removal_token"` | The effect triggers whenever a Removal Token is spent. Ignores comparisons. |
-| `"spend_reroll_token"` | The effect triggers whenever a Reroll Token is spent. Ignores comparisons. |
-| `"skip"` | The effect triggers whenever the player skips an item or symbol choice. Ignores comparisons. |
+| `"spend_removal_token"` | The effect triggers whenever a Removal Token is spent. Ignores comparisons. Item-exclusive. |
+| `"spend_reroll_token"` | The effect triggers whenever a Reroll Token is spent. Ignores comparisons. Item-exclusive. |
+| `"skip"` | The effect triggers whenever the player skips an item or symbol choice. Ignores comparisons. Item-exclusive. |
 | `"reverse_adjacent_symbol"` | Adjacent symbols apply the effect to the originating symbol if they fall under the `"reverse_groups"` or `"reverse_type"`. |
