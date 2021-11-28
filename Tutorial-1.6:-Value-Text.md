@@ -48,7 +48,7 @@ The full list of modifiable color identifiers can be found on this page: [Color 
 
 Using a modifiable color identifier is highly recommended and good practice. Many players modify their reminder text colors to make the contrast easier on the eyes, so forcing, say, `"color": "FFFFFF"` on a player is highly discouraged.
 
-The `"value"` variable works identically to the way "`diif`" does in the sense that it can be passed an Int/Float, or a `var_math` Dictionary. Because of this, we know that the reminder text will be equal to `2 * times_displayed` or "Double the number of times the symbol has appeared."
+The `"value"` variable works identically to the way "`diff`" does in the sense that it can be passed an Int/Float, or a `var_math` Dictionary. Because of this, we know that the reminder text will be equal to `2 * times_displayed` or "Double the number of times the symbol has appeared."
 
 Based on our script file, which should currently look like this...
 
