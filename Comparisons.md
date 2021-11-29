@@ -35,6 +35,7 @@ The following are variables that can be referenced in a comparison under the `"a
 | Bool | removed | Returns `true` if a symbol was removed this spin. |
 | String | type | Returns the `type` that the symbol or item is. |
 | String | groups | Returns the groups that the symbol or item belongs to. The comparison will be `true` if `b` is any of the groups. |
+| String | rarity | Returns the `rarity` that the symbol or item is. |
 | Int | value | Returns the base value of the symbol/item. |
 | Int | value_bonus | Returns the additive bonus value of the symbol. Cannot be used on Items. |
 | Float | value_multiplier | Returns the multiplicative bonus value of the symbol. Cannot be used on Items. |
@@ -44,7 +45,7 @@ The following are variables that can be referenced in a comparison under the `"a
 | Int | times_coins_given | Returns the total number of a symbol has given 1 coin or more. Cannot be used on Items. |
 | Int | times_displayed | Returns the total number of times a symbol has been displayed. Cannot be used on Items. |
 | Int | saved_value | A value that can be increased/decreased with other effects.<br>For example, Light Bulb uses this value to keep track of the number of times its given out a multiplier (with an effect not shown here).<br>It checks to destroy itself with the following comparison:<br>`					{"a": "saved_value", "b": 5, "greater_than_eq": true}`|
-| Bool| indestructible | Returns whether or not the symbol is indestructible. Cannot be used on Items. |
+| Bool | indestructible | Returns whether or not the symbol is indestructible. Cannot be used on Items. |
 | Int | grid_position_x | Returns the x position of the symbol, starts counting at 0. Cannot be used on Items. |
 | Int | grid_position_y | Returns the y position of the symbol, starts counting at 0. Cannot be used on Items. |
 | Int | hotfix_num | Returns the total number of hotfixes the game has received since the last Content Patch. |
