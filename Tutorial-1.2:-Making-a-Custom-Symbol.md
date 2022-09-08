@@ -20,6 +20,8 @@ func _init():
 	type = ""
 	inherit_effects = false
 	inherit_art = false
+	inherit_groups = false
+	inherit_description = false
 	display_name = ""
 	localized_names = {}
 	value = 0
@@ -34,6 +36,7 @@ func _init():
 	{},
 	{}
 	]
+
 ```
 
 (You should never modify the first three lines of a script file, the engine won't accept any mods without those three exact lines)
