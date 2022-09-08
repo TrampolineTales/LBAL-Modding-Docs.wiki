@@ -18,7 +18,7 @@ The following are the variables that can be passed to the Dictionary:
 
 | Type | Variable | Notes |
 | ----------- | ----------- | ----------- |
-| Array | var_math | An Array of Dictionaries. The dictionaries must contain one of the following keys: `"+"`, `"-"`, `"*"`, or `"/"` |
+| Array | var_math | An Array of Dictionaries. The dictionaries must contain one of the following keys as the first key in the dictionary: `"+"`, `"-"`, `"*"`, or `"/"` |
 | Multiple | starting_value | The value that will be modified by the key/value pairs in the `var_math` Array. `0` by default. Can be passed an Int/Float, or a String which will be replaced with the variable with the same name as the String. |
 | Bool | target_self | If `true`, the starting_value will check for replacement variables on the originating symbol/item. Useful if the effect containing this Dictionary is applied to a symbol/item other than the originating one. |
 
