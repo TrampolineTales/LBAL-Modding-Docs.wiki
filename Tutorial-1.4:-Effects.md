@@ -56,6 +56,8 @@ func _init():
 	type = "cool_symbol"
 	inherit_effects = false
 	inherit_art = false
+	inherit_groups = false
+	inherit_description = false
 	display_name = "Cool Symbol"
 	localized_names = {}
 	value = 5
