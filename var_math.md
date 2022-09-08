@@ -67,3 +67,12 @@ The following are the variables that can replace the String in `+`, `-`, `*`, `/
 * Every value listed under [Item Variables](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Item-Variables)
 
 * Every value listed under [Comparisons - "a" variables](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Comparisons#a-variables) that doesn't specify "Cannot be used on Items."
+
+### Caveats
+
+The following variables must be passed as a dictionary to `+`, `-`, `*`, `/`, or `starting_value`:
+
+| Type | Variable | Notes |
+| ----------- | ----------- | ----------- |
+| Int | counted_symbols | For example, the following will be equal to the total number of Emeralds minus 5: `{"starting_value": {"counted_symbols": "emerald"}, "var_math": [{"-": 5}]}` |
+| Multiple | saved_values | For example, the following will be equal to the 4th value in the `saved_values` Array times 2: `{"starting_value": {"saved_values": {"value_num": 3}}, "var_math": [{"*": 2}]}` |
