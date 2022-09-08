@@ -17,6 +17,7 @@ If every comparison returns `true` (or if there are no comparisons in the Array)
 | Bool | greater_than | If `true`, the comparison will be considered `true` if `a` is greater than `b`. |
 | Bool | greater_than_eq | If `true`, the comparison will be considered `true` if `a` is greater than or equal to `b`. |
 | Bool | target_self | If `true`, the `"a"` variable will check for replacement variables on the originating symbol/item. Useful if the effect containing this Dictionary is applied to a symbol/item other than the originating one. |
+| Int | value_num | Used when the `"a"` variable is `"saved_values"` to determine the specific instance to compare in the `saved_values` Array. |
 
 Examples:
 
@@ -50,3 +51,4 @@ The following are variables that can be referenced in a comparison under the `"a
 | Int | grid_position_y | Returns the y position of the symbol, starts counting at 0. Cannot be used on Items. |
 | Int | hotfix_num | Returns the total number of hotfixes the game has received since the last Content Patch. |
 | Int | multiple_of | Checks if the end-of-spin coins gained is a multiple of `b`. If so, the comparison returns `true`. |
+| Multiple | saved_values | Returns the number in the `saved_values` Array in the index position of `"value_num"`.<br>For example, the following will be `true` if the 3rd value in the `saved_values` Array is equal to `7`:<br>`{"a": "saved_values", "b": 7, "value_num": 2}` |
