@@ -26,3 +26,5 @@ Effects are Dictionaries that are assigned to Symbols and Items and trigger each
 | Array | items_to_add | An Array of items to add when the effect triggers. |
 | Array | reverse_groups | An Array of groups to be checked if the `effect_type` is `"reverse_adjacent_symbol"`. Checks if the adjacent symbol belongs to any of the groups. |
 | String | reverse_type | A type to be checked if the `effect_type` is `"reverse_adjacent_symbol"`. Checks if the adjacent symbol is the same type. |
+| Bool | last | If `true`, the effect will be executed after all other "normal" effects have been executed. |
+| Bool | push_front | If `true`, the effect will be executed before all other "normal" effects will be executed. |
