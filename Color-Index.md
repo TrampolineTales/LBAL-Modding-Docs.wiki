@@ -26,7 +26,7 @@ The following is a list of some useful color hex codes that appear frequently:
 | [49AA10](https://www.color-hex.com/color/49AA10) | Reroll Tokens | The color used to represent Reroll Token values in descriptions. |
 | [6B6B6B](https://www.color-hex.com/color/6B6B6B) | Removal Tokens | The color used to represent Removal Token values in descriptions. |
 | [FF005D](https://www.color-hex.com/color/FF005D) | Essences | The color used to represent Essence Tokens values in descriptions, as well as the Essence rarity. |
-| [797979](https://www.color-hex.com/color/797979) | Common | The color used to represent the Common rarity. |
+| [797979](https://www.color-hex.com/color/797979) | Common | The color used to represent the Common rarity, as well as the reminder text for destroyable items. |
 | [38769A](https://www.color-hex.com/color/38769A) | Uncommon | The color used to represent the Uncommon rarity. |
 | [F8F87B](https://www.color-hex.com/color/F8F87B) | Rare | The color used to represent the Rare rarity. |
 | [4A1369](https://www.color-hex.com/color/4A1369) | Very Rare | The color used to represent the Very Rare rarity. |
