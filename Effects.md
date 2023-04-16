@@ -28,3 +28,4 @@ Effects are Dictionaries that are assigned to Symbols and Items and trigger each
 | String | reverse_type | A type to be checked if the `effect_type` is `"reverse_adjacent_symbol"`. Checks if the adjacent symbol is the same type. |
 | Bool | last | If `true`, the effect will be executed after all other "normal" effects have been executed. |
 | Bool | push_front | If `true`, the effect will be executed before all other "normal" effects will be executed. |
+| Bool | unconditional | If `true`, the effect will apply to every symbol that appears in the affected symbols' `grid_position`. For example, this is used on symbols like Buffing Capsule or Golden Arrow to make them increase the value of symbols that are added during a spin. Cannot be used in combination with a `type` or `groups` comparison. Cannot be used on Items. |
