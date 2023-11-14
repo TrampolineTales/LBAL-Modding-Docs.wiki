@@ -39,10 +39,21 @@ The following is a list of every hex code that corresponds to a custom color set
 | [FFFFFF](https://www.color-hex.com/color/FFFFFF) | button_color_misc_text | The color of the Text in the Email buttons. Referred to as `Button Text 8` in the settings menu. |
 | [FFFFFF](https://www.color-hex.com/color/FFFFFF) | button_color_inventory_text | The color of the Text in the Inventory button. Referred to as `Button Text 9` in the settings menu. |
 | [FFFFFF](https://www.color-hex.com/color/FFFFFF) | button_color_header_text | The color of the Text in the Options menu Header buttons. Referred to as `Button Text 10` in the settings menu. |
-| [FFFFFF](https://www.color-hex.com/color/FFFFFF) | text_color_misc | The color of the Text that appears in the game. Referred to as `Text 1` in the settings menu. |
-
-| [FFFFFF](https://www.color-hex.com/color/FFFFFF) | text_color_misc | The color of the Text that appears in the game. Referred to as `Text 1` in the settings menu. |
-| [FFFFFF](https://www.color-hex.com/color/FFFFFF) | text_color_misc | The color of the Text that appears in the game. Referred to as `Text 1` in the settings menu. |
+| [FFFFFF](https://www.color-hex.com/color/FFFFFF) | text_color_misc | The default color of Text. Referred to as `Text 1` in the settings menu. |
+| [E14A68](https://www.color-hex.com/color/E14A68) | text_color_keyword | The color of Keyword text that appears in symbol and item descriptions, such as "destroyed" or "removed." Can be referenced in symbol and item descriptions. Referred to as `Text 2` in the settings menu. |
+| [797979](https://www.color-hex.com/color/797979) | text_color_common | The color of Common Rarity text that appears on symbols and items. Can be referenced in symbol and item descriptions. Referred to as `Text 3` in the settings menu. |
+| [38769A](https://www.color-hex.com/color/38769A) | text_color_uncommon | The color of Uncommon Rarity text that appears on symbols and items. Can be referenced in symbol and item descriptions. Referred to as `Text 4` in the settings menu. |
+| [F8F87B](https://www.color-hex.com/color/F8F87B) | text_color_rare | The color of Rare Rarity text that appears on symbols and items. Can be referenced in symbol and item descriptions. Referred to as `Text 5` in the settings menu. |
+| [4A1369](https://www.color-hex.com/color/4A1369) | text_color_very_rare | The color of Very Rare Rarity text that appears on symbols and items. Can be referenced in symbol and item descriptions. Referred to as `Text 6` in the settings menu. |
+| [FF005D](https://www.color-hex.com/color/FF005D) | text_color_essence | The color of Essence Rarity text that appears on items. Can be referenced in symbol and item descriptions. Referred to as `Text 7` in the settings menu. |
+| [000000](https://www.color-hex.com/color/000000) | options_background | The background color of the Options menu. |
+| [640F39](https://www.color-hex.com/color/640F39) | symbol_background | The background color of the symbol selectors that appear in emails. |
+| [094643](https://www.color-hex.com/color/094643) | item_background | The background color of the item selectors that appear in emails. |
+| [122950](https://www.color-hex.com/color/122950) | email_background | The background color of Emails. |
+| [000000](https://www.color-hex.com/color/000000) | email_border | The color of the border around Emails. |
+| [FFFFFF](https://www.color-hex.com/color/FFFFFF) | scroll_bar | The color of Scroll Bars. |
+| [000000](https://www.color-hex.com/color/000000) | scroll_bar_border | The color of the border around Scroll Bars. |
+| [000000](https://www.color-hex.com/color/000000) | reel_border | The color of the border around the Reels. |
 
 The following is a list of some useful color hex codes that appear frequently:
 
