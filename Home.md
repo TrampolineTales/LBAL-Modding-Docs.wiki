@@ -2,7 +2,7 @@
 
 ## What is this wiki?
 
-This wiki shows players of [Luck be a Landlord](http://luckbealandlord.com/) how to use the modding API!
+This wiki shows players of [Luck be a Landlord](http://LuckBeALandlord.com/) how to use the modding API!
 
 This GitHub repo is exclusively for documentation of the API and does not contain any source code.
 
@@ -15,8 +15,6 @@ The modding API currently supports the following:
 3. Modifications to existing symbols
 4. Modifications to existing items
 5. More to come!
-
-The modding API do not currently support every variable and effect that the base symbols use. For example, the destruction-prevention effect of Dove isn't currently supported in the API. However, every variable and effect will gradually be added over time.
 
 ## Where should I start?
 
@@ -31,6 +29,6 @@ The modding API do not currently support every variable and effect that the base
 5. [Effects (Advanced Usage)](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Tutorial-1.5:-Effects-(Advanced-Usage))
 6. [Value Text](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Tutorial-1.6:-Value-Text)
 
-#### Tutorial Series 2: Making a Mod (From Idea to Upload):
+#### Tutorial Series 2: More Modding Concepts:
 
 1. [Descriptions](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Tutorial-2.1:-Descriptions)
