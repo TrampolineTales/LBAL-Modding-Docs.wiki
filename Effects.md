@@ -19,7 +19,7 @@ Effects are Dictionaries that are assigned to Symbols and Items and trigger each
 | Array | forbidden_items | An Array of Strings of items that cannot be in the player's inventory for the effect to trigger. |
 | Array | forbidden_destroyed_items | An Array of Strings of items that cannot have been destroyed this game for the effect to trigger. |
 | Bool | target_self | If `true`, the `value_to_change`/`diff` will be applied to the source symbol. Even if the `effect_type` is not `"self"`  |
-| Bool | one_time | If `true`, the effect can only be applied to a symbol once per spin. Cannot be used on Items. |
+| Bool | one_time | If `true`, the effect can only be applied to a symbol once per spin. Cannot be used on items. |
 | Bool | capsule_effect | `true` if an effect should have its `diff` multiplied in relation to `capsule_machine` and `capsule_machine_essence`. |
 | String | item_to_destroy | The type of item to destroy if the effect triggers. |
 | Array | tiles_to_add | An Array of symbols to add when the effect triggers.<br>Example: `"tiles_to_add": [{"type": "apple"}, {"type": "apple"}, {"group": "gem", "min_rarity": "rare"}, {"group": "hex"}]`<br>This will make add 2 Apples, a symbol with the group of Gem with the Rarity of Rare or better, and and a symbol with the group of Hex when the effect triggers.<br>If you want to get a random previously destroyed symbol (like Time Capsule), add a string equal to "prev_destroyed_symbol" where you would normally put a dictionary. |
@@ -28,4 +28,4 @@ Effects are Dictionaries that are assigned to Symbols and Items and trigger each
 | String | reverse_type | A type to be checked if the `effect_type` is `"reverse_adjacent_symbol"`. Checks if the adjacent symbol is the same type. |
 | Bool | last | If `true`, the effect will be executed after all other "normal" effects have been executed. |
 | Bool | push_front | If `true`, the effect will be executed before all other "normal" effects will be executed. |
-| Bool | unconditional | If `true`, the effect will apply to every symbol that appears in the affected symbols' `grid_position`. For example, this is used on symbols like Buffing Capsule or Golden Arrow to make them increase the value of symbols that are added during a spin. Cannot be used in combination with a `type` or `groups` comparison. Cannot be used on Items. |
+| Bool | unconditional | If `true`, the effect will apply to every symbol that appears in the affected symbols' `grid_position`. For example, this is used on symbols like Buffing Capsule or Golden Arrow to make them increase the value of symbols that are added during a spin. Cannot be used in combination with a `type` or `groups` comparison. Cannot be used on items. |
