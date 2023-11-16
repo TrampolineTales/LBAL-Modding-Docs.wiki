@@ -6,7 +6,7 @@ The following is a list of every variable that can be modified in a mod's script
 
 | Type | Variable | Notes |
 | ----------- | ----------- | ----------- |
-| String | mod_type | Accepted Variables: `"symbol"/"item"/"existing_symbol"/"existing_item"/"art_replacement"` |
+| String | mod_type | Accepted Variables: `"symbol"/"item"/"existing_symbol"/"existing_item"/"art_replacement"/"group_addition"` |
 | String | type | An identifier for your symbol or item. Make sure this is unique from your other mods!<br>If you assign `mod_type` to `"existing_symbol"` or `"existing_item"`, this value HAS to be the type of the symbol/item you're modifying/replacing |
 | String | display_name | The name of the mod that is displayed to the player.<br>Does not have to match the `type` variable. |
 | Int | value | The base number of coins that a symbol/item will give each spin (without any effects). |
@@ -24,7 +24,7 @@ The following is a list of every variable that can be modified in a mod's script
 | Bool | inherit_art | For an `existing_symbol` or `existing_item`.<br>If `true`, the mod will not look in the `/art` directory for its Sprite. If `false`, the mod will. |
 | Bool | inherit_groups | For an `existing_symbol` or `existing_item`.<br>If `true`, the mod will have the groups of the base symbol/item (Any additional effects in the `groups` Array will be appended). If `false`, the mod will not have any of the groups of the base symbol/item. |
 | Bool | inherit_description | For an `existing_symbol` or `existing_item`.<br>If `true`, the mod will append the contents of `description` to the base symbol/item's description |
-| Dictionary | localized_names | Will replace the `display_name` if the game is played in a supported language.<br>Accepted Variables: `"en"/"pt_BR"/"zh"/"ru"/"fr"/"it"/"de"/"es_ES"/"da_DK"/"ja"/"ko"/"zh_TW"/"es"/"pl"/"vi"/"pt_PT"/"tr"`<br>(English/Brazilian-Portuguese/Simplified Chinese/Russian/French/Italian/German/Spain-Spanish/Danish/Japanese/Korean/Traditional Chinese/LatAm-Spanish/Polish/Vietnamese/European-Portuguese/Turkish)<br>Example: `localized_names = {"en": "Ninja and Mouse", "pt_BR": "Ninja e Rato", "zh: "忍者和老鼠", "ru": Ниндзя и мышь"}` |
+| Dictionary | localized_names | Will replace the `display_name` if the game is played in a supported language.<br>Accepted Variables: `"en"/"pt_BR"/"zh"/"ru"/"fr"/"it"/"de"/"es_ES"/"da_DK"/"ja"/"ko"/"zh_TW"/"es"/"pl"/"vi"/"pt_PT"/"tr"/"th"/"bg"`<br>(English/Brazilian-Portuguese/Simplified Chinese/Russian/French/Italian/German/Spain-Spanish/Danish/Japanese/Korean/Traditional Chinese/LatAm-Spanish/Polish/Vietnamese/European-Portuguese/Turkish/Thai/Bulgarian)<br>Example: `localized_names = {"en": "Ninja and Mouse", "pt_BR": "Ninja e Rato", "zh: "忍者和老鼠", "ru": Ниндзя и мышь"}` |
 | Dictionary | localized_description | Will replace the `description` if the game is played in a supported language.<br>Supports the same variables and functions the same as `localized_names`. |
 | Bool | cannot_be_disabled | If `true`, the item cannot be disabled by the player. Item-exclusive. |
 | Bool | manually_destroyable | If `true`, the item can be manually destroyed by the player. Item-exclusive.<br>Automatically appends the text "(Click on this item to destroy it)" to the item's description. |
@@ -32,3 +32,5 @@ The following is a list of every variable that can be modified in a mod's script
 | Bool | skip_rent_on_destroy | If `true`, the item allows the player to skip a rent payment if destroyed in the email prompt when rent is due. Doesn't do anything if `can_be_destroyed_before_rent` is `false`. Item-exclusive.
 | Array | [symbol_triggers]() | An Array of dictionaries which determine if an item's `symbol_trigger` variable is `true` this spin. Item-exclusive.
 | Dictionary | [value_text](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Tutorial-1.6:-Value-Text) | Determines what is displayed for a symbol or item's reminder text.
+| Int | count_at_start | The number of this symbol or item that are added to the player's inventory at the beginning of a new game.
+| Array | symbols_removed_pre_spin | An Array of dictionaries that determine symbol types and/or groups that an item removes before a spin. Item-exclusive.<br>Example: `[{"type": "cherry"}, {"type": "cat"}, {"groups": "human"}]` will remove all Cherries, Cats, and symbols in the `"human"` group before a spin.
