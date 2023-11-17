@@ -88,4 +88,6 @@ func _init():
 
 The `2` is added via `value_text`, the `3x` is added via the 4th effect in `effects` (`{"value_to_change": "permanent_multiplier", "anim": "shake", "diff": {"starting_value": 2, "var_math": [{"+": "times_displayed"}]}}`).
 
-Now that we've got a decent idea of how to modify a mod's script file, we're ready to move on to the next set of tutorials!
+In the next tutorial, we'll go over how to add art to Cool Symbol:
+
+[Tutorial: Art](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Tutorial-1.7:-Art)
