@@ -44,6 +44,7 @@ The following are variables that can be referenced in a comparison under the `"a
 | Int | coins_earned | Returns the total number of coins a symbol has earned. Cannot be used on Items. |
 | Int | times_coins_given | Returns the total number of times a symbol has given 1 coin or more. Cannot be used on Items. |
 | Int | times_displayed | Returns the total number of times a symbol has been displayed. Cannot be used on Items. |
+| Int | item_count | Returns the number of copies of an item in the player's inventory. Item-exclusive. |
 | Int | saved_value | A value that can be increased/decreased with other effects.<br>For example, Light Bulb uses this value to keep track of the number of times its given out a multiplier (with an effect not shown here).<br>It checks to destroy itself with the following comparison:<br>`{"a": "saved_value", "b": 5, "greater_than_eq": true}`|
 | Bool | indestructible | Returns whether or not the symbol is indestructible. Cannot be used on Items. |
 | Int | grid_position_x | Returns the x position of the symbol, starts counting at 0. Cannot be used on Items. |
