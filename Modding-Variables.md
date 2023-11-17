@@ -6,8 +6,8 @@ The following is a list of every variable that can be modified in a mod's script
 
 | Type | Variable | Notes |
 | ----------- | ----------- | ----------- |
-| String | mod_type | Accepted Variables: `"symbol"/"item"/"existing_symbol"/"existing_item"/"art_replacement"/"group_addition"` |
-| String | type | An identifier for your symbol or item. Make sure this is unique from your other mods!<br>If you assign `mod_type` to `"existing_symbol"` or `"existing_item"`, this value HAS to be the type of the symbol/item you're modifying/replacing |
+| String | mod_type | Accepted Variables: `"symbol"/"item"/"existing_symbol"/"existing_item"/"email"/"art_replacement"/"group_addition"` |
+| String | type | An identifier for your symbol, item, or email. Make sure this is unique from your other mods!<br>If you assign `mod_type` to `"existing_symbol"` or `"existing_item"`, this value HAS to be the type of the symbol/item you're modifying/replacing |
 | String | display_name | The name of the mod that is displayed to the player.<br>Does not have to match the `type` variable. |
 | Int | value | The base number of coins that a symbol/item will give each spin (without any effects). |
 | String | description | The description of the mod's effects that are displayed to the player. |
@@ -34,3 +34,15 @@ The following is a list of every variable that can be modified in a mod's script
 | Dictionary | [value_text](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Tutorial-1.6:-Value-Text) | Determines what is displayed for a symbol or item's reminder text.
 | Int | count_at_start | The number of this symbol or item that are added to the player's inventory at the beginning of a new game.
 | Array | symbols_removed_pre_spin | An Array of dictionaries that determine symbol types and/or groups that an item removes before a spin. Item-exclusive.<br>Example: `[{"type": "cherry"}, {"type": "cat"}, {"groups": "human"}]` will remove all Cherries, Cats, and symbols in the `"human"` group before a spin.
+
+## Email-Exclusive Variables
+| Type | Variable | Notes |
+| ----------- | ----------- | ----------- |
+| String | header_text | The text that appears in the header section of an email. |
+| Dictionary | localized_header_text | Will replace the `header_text` if the game is played in a supported language.<br>Supports the same variables and functions the same as `localized_names`. |
+| String | text | The text that appears in the body of an email. |
+| Dictionary | localized_text | Will replace the `text` if the game is played in a supported language.<br>Supports the same variables and functions the same as `localized_names`. |
+| Array | replies | Strings that appear in the reply buttons at the bottom of an email. |
+| Dictionary | localized_replies | Will replace the `replies` if the game is played in a supported language.<br>Supports the same variables and functions the same as `localized_names`. |
+| Bool | prompt | Determines if the email uses the compact "prompt" interface (the pop-ups that appear from items like Swapping Device and Oil Can). |
+| Array | [reply_results]() | An array of dictionaries that correspond to each reply. The 1st dictionary in the `reply_results` array will occur if the 1st `replies` button is pressed. The 2nd dictionary will occur if the 2nd button is pressed, and so on. The syntax for the dictionaries can be found [here](). |
