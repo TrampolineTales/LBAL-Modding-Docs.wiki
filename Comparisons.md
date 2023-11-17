@@ -60,6 +60,8 @@ The following are variables that can be referenced in a comparison under the `"a
 | Int | rent_due | Returns the number of coins the player will have to pay when rent is due. |
 | Int | spins_left | Returns the number of spins left until rent is due. |
 | Int | symbols_destroyed_this_spin | Returns the number of symbols that have been destroyed this spin. |
+| Int | items_destroyed_this_spin | Returns the number of items that have been destroyed this spin. |
+| Int | non_singular_symbols | Returns the number of symbols that have 2 or more copies of themselves in the inventory. |
 | Int | extra_symbol_choices | Returns the number of extra symbol choice emails the player sees after a spin. |
 | Int | extra_item_choices | Returns the number of extra item choice emails the player sees after paying rent. |
 | Int | symbols_to_choose_from | Returns the number of symbols the player can choose from in an email. |
