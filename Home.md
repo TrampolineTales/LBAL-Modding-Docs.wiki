@@ -6,6 +6,8 @@ This wiki shows players of [Luck be a Landlord](http://LuckBeALandlord.com/) how
 
 This GitHub repo is exclusively for documentation of the API and does not contain any source code.
 
+This wiki is under construction. Much of the wiki is not currently accurate for the current version of Luck be a Landlord, but will _become_ accurate when v1.2 releases on January 5th, 2024. Thank you for your patience!
+
 ## What can the modding API do?
 
 The modding API currently supports the following:
