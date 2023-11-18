@@ -15,7 +15,7 @@ The following is a list of every variable that can be modified in a mod's script
 | Array | values | Base values that can be accessed within `effects` and/or `description`.<br>If you don't mind hard-coding your variables, you can ignore this. |
 | Array | groups | The groups that an item or symbol belongs to for the purpose of `effects` and `description`. |
 | Array | sfx | The base names of sound effects that can be played when a symbol animates. |
-| Array | [effects](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Tutorial-1.4:-Effects) | The array of effects that make up the logic of the symbol/item. |
+| Array | [effects](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Effects) | The array of effects that make up the logic of the symbol/item. |
 
 ## Optional Variables
 | Type | Variable | Notes |
@@ -45,4 +45,4 @@ The following is a list of every variable that can be modified in a mod's script
 | Array | replies | Strings that appear in the reply buttons at the bottom of an email. |
 | Dictionary | localized_replies | Will replace the `replies` if the game is played in a supported language.<br>Supports the same variables and functions the same as `localized_names`. |
 | Bool | prompt | Determines if the email uses the compact "prompt" interface (the pop-ups that appear from items like Swapping Device and Oil Can). |
-| Array | [reply_results]() | An array of dictionaries that correspond to each reply. The 1st dictionary in the `reply_results` array will occur if the 1st `replies` button is pressed. The 2nd dictionary will occur if the 2nd button is pressed, and so on. The syntax for the dictionaries can be found [here](). |
+| Array | reply_results | An array of dictionaries that correspond to each reply. The 1st dictionary in the `reply_results` array will occur if the 1st `replies` button is pressed. The 2nd dictionary will occur if the 2nd button is pressed, and so on. The syntax for the dictionaries is the same as [effects](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Effects). |
