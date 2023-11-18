@@ -14,7 +14,7 @@ Every effect can has an `effect_type` variable which can greatly modify how the 
 | `"spend_removal_token"` | The effect triggers whenever a Removal Token is spent. Ignores comparisons. Item-exclusive. |
 | `"spend_reroll_token"` | The effect triggers whenever a Reroll Token is spent. Ignores comparisons. Item-exclusive. |
 | `"skip"` | The effect triggers whenever the player skips an item or symbol choice. Ignores comparisons. Item-exclusive. |
-| "symbol_added" | The effect triggers whenever the player adds a symbol while the reels are not spinning. |
-| "item_added" | The effect triggers whenever the player adds a item while the reels are not spinning. |
-| "rent_paid" | The effect triggers whenever the player pays their rent. |
+| `"symbol_added"` | The effect triggers whenever the player adds a symbol while the reels are not spinning. |
+| `"item_added"` | The effect triggers whenever the player adds a item while the reels are not spinning. |
+| `"rent_paid"` | The effect triggers whenever the player pays their rent. |
 | `"reverse_adjacent_symbol"` | Adjacent symbols apply the effect to the originating symbol if they fall under the `"reverse_groups"` or `"reverse_type"`. Cannot be used on items. |
