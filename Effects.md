@@ -15,8 +15,10 @@ Effects are Dictionaries that are assigned to Symbols and Items and trigger each
 | Dictionary | rarity_mod | A Dictionary of multipliers that affect symbol/item rarity.<br>Example: `"rarity_mod": {"symbols": [{"uncommon": 0.5}], "items": [{"very_rare": 3}]}`<br>This will make Uncommon Symbols 0.5x as likely to appear, and Very Rare items 3x as likely to appear. |
 | Dictionary | forced_rarities | Forces symbols/items of the specified rarities to appear after the spin.<br>Example: `"forced_rarities": {"symbols": ["rare", "rare", "uncommon"], "or_better": true}`<br>Will force 2 Rare symbols (or better) and 1 Uncommon symbol (or better) to appear after this spin. This does not increase any rarity chances, it only makes more common symbols/items impossible to obtain.<br>Since this only effects the spin directly after its effect, forcing the rarity of items will only be relevant if an item choice would be possible.
 | Array | required_items | An Array of Strings of items that are must be in the player's inventory for the effect to trigger. |
+| Array | required_disabled_items | An Array of Strings of items that are must be in the player's inventory for the effect to trigger. Only checks disabled items. |
 | Array | required_destroyed_items | An Array of Strings of items that must have been destroyed this game for the effect to trigger. |
 | Array | forbidden_items | An Array of Strings of items that cannot be in the player's inventory for the effect to trigger. |
+| Array | forbidden_disabled_items | An Array of Strings of items that cannot be in the player's inventory for the effect to trigger. Only checks disabled items. |
 | Array | forbidden_destroyed_items | An Array of Strings of items that cannot have been destroyed this game for the effect to trigger. |
 | Bool | target_self | If `true`, the `value_to_change`/`diff` will be applied to the source symbol. Even if the `effect_type` is not `"self"`  |
 | Bool | one_time | If `true`, the effect can only be applied to a symbol once per spin. Cannot be used on items. |
