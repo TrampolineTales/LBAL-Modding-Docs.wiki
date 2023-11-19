@@ -15,8 +15,8 @@ The following is a list of every variable that can be modified with `value_to_ch
 | Bool | indestructible | The symbol cannot be destroyed if this is `true`. |
 | Bool | wildcarded | If `true`, the symbol will have the logic of the Wildcard symbol. |
 | Dictionary | pointing_directions | Changing this value will make the symbol point different directions for the purpose of `pointed_symbols`.<br>For example, `{"directions": ["NW", "W"]}` will make the symbol point Northwest and West. The possible directions are `"ALL"`, `"N"`, `"NE"`, `"E"`, `"SE"`, `"S"`, `"SW"`, `"W"`, and `"NW"` |
-| Int | symbols_to_choose_from | The total symbols to choose from in an `"add_tile"` email. |
-| Int | items_to_choose_from | The total items to choose from in an `"add_item"` email. |
+| Int | symbols_to_choose_from | The total symbols to choose from an `"add_tile"` email. |
+| Int | items_to_choose_from | The total items to choose from an `"add_item"` email. |
 | Int | extra_symbol_choices | The total additional `"add_tile"` emails that appear after a spin |
 | Int | extra_item_choices | The total additional `"add_item"` emails that appear after a spin. |
 | Int | spins_left | Modifying this variable will increase or decrease the total numbers of spins left before rent is due. |
