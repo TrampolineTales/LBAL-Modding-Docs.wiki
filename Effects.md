@@ -30,6 +30,7 @@ Effects are Dictionaries that are assigned to Symbols and Items and trigger each
 | Array | emails_to_add | An Array of emails to add when the effect triggers.<br>Example: `"emails_to_add": [{"type": "add_item"}]`<br>This will add an email that allows the player to choose an item. |
 | Array | reverse_groups | An Array of groups to be checked if the `effect_type` is `"reverse_adjacent_symbol"`. Checks if the adjacent symbol belongs to any of the groups. |
 | String | reverse_type | A type to be checked if the `effect_type` is `"reverse_adjacent_symbol"`. Checks if the adjacent symbol is the same type. |
+| Bool | add_to_array | If `true`, the `value_to_change`/`diff` will be appended to the end of an array. Necessary for some variables, like `permanent_bonuses`. |
 | Bool | last | If `true`, the effect will be executed after all other "normal" effects have been executed. |
 | Bool | push_front | If `true`, the effect will be executed before all other "normal" effects will be executed. |
 | Bool | unconditional | If `true`, the effect will apply to every symbol that appears in the affected symbols' `grid_position`. For example, this is used on symbols like Buffing Capsule or Golden Arrow to make them increase the value of symbols that are added during a spin. Cannot be used in combination with a `type` or `groups` comparison. Cannot be used on items. |
