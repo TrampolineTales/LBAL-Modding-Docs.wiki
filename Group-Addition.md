@@ -1,3 +1,5 @@
+# Group Addition
+
 A Group Addition mod is a quick way to mass-add a number of symbols to a group without having to create a new script file for every symbol we want to modify.
 
 In order to create a Group Addition mod, we need a file named `group_addition.gd` in our mod's `scripts` folder. The content of the file must be as follows:
