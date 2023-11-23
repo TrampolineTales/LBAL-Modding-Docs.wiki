@@ -15,9 +15,10 @@ The modding API currently supports the following:
 1. Custom symbols
 2. Custom items
 3. Custom emails
-4. Modifications to existing symbols
-5. Modifications to existing items
-6. More to come!
+4. Custom fine print
+5. Modifications to existing symbols
+6. Modifications to existing items
+7. More to come!
 
 ## Where should I start?
 
