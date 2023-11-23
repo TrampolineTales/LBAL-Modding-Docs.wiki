@@ -6,7 +6,7 @@ The following is a list of every variable that can be modified in a mod's script
 
 | Type | Variable | Notes |
 | ----------- | ----------- | ----------- |
-| String | mod_type | Accepted Variables: `"symbol"`/`"item"`/`"existing_symbol"`/`"existing_item"`/[`"email"`](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Modding-Variables#email-exclusive-variables)/[`"art_replacement"`](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Art-Replacement)/[`"group_addition"`](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Group-Addition) |
+| String | mod_type | Accepted Variables: `"symbol"`/`"item"`/`"existing_symbol"`/`"existing_item"`/[`"email"`](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Modding-Variables#email-exclusive-variables)/[`"fine_print"`](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Fine-Print)/[`"art_replacement"`](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Art-Replacement)/[`"group_addition"`](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Group-Addition) |
 | String | type | An identifier for your symbol, item, or email. Make sure this is unique from your other mods!<br>If you assign `mod_type` to `"existing_symbol"` or `"existing_item"`, this value HAS to be the type of the symbol/item you're modifying/replacing |
 | String | display_name | The name of the mod that is displayed to the player.<br>Does not have to match the `type` variable. |
 | Int | value | The base number of coins that a symbol/item will give each spin (without any effects). |
@@ -15,7 +15,7 @@ The following is a list of every variable that can be modified in a mod's script
 | Array | values | Base values that can be accessed within `effects` and/or `description`.<br>If you don't mind hard-coding your variables, you can ignore this. |
 | Array | groups | The groups that an item or symbol belongs to for the purpose of `effects` and `description`. |
 | Array | sfx | The base names of sound effects that can be played when a symbol animates. |
-| Array | [effects](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Effects) | The array of effects that make up the logic of the symbol/item. |
+| Array | [effects](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Effects) | The array of effects that make up the logic of the symbol, item, email, or fine print. |
 
 ## Optional Variables
 | Type | Variable | Notes |
@@ -46,3 +46,13 @@ The following is a list of every variable that can be modified in a mod's script
 | Dictionary | localized_replies | Will replace the `replies` if the game is played in a supported language.<br>Supports the same variables and functions the same as `localized_names`. |
 | Bool | prompt | Determines if the email uses the compact "prompt" interface (the pop-ups that appear from items like Swapping Device and Oil Can). |
 | Array | reply_results | An array of dictionaries that correspond to each reply. The 1st dictionary in the `reply_results` array will occur if the 1st `replies` button is pressed. The 2nd dictionary will occur if the 2nd button is pressed, and so on. The syntax for the dictionaries is the same as [effects](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Effects). |
+
+## Fine Print-Exclusive Variables
+| Type | Variable | Notes |
+| ----------- | ----------- | ----------- |
+| String | text | The description of the fine print. |
+| Dictionary | localized_text | Will replace the `text` if the game is played in a supported language.<br>Supports the same variables and functions the same as `localized_names`. |
+| String | relevant_type | The type of the symbol or item that the fine print affects. |
+| String | relevant_group | The group of the symbol or item that the fine print affects. |
+| Int | difficulty | If `1`, the fine print is considered difficult and will not appear if the apartment floor is 14 or lower. |
+| Bool | for_items | Must be `true` if the fine print affects one or more items, the fine print will not function properly otherwise. |
