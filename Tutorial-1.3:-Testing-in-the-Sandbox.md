@@ -13,7 +13,7 @@ Linux: `~/.local/share/godot/app_userdata/Luck be a Landlord/LBAL-Sandbox-Data.s
 We'll open the file with our text editor, which by default, should look like this:
 
 ```
-{"sandbox": false, "coins": 1, "reroll_tokens": 0, "removal_tokens": 0, "essence_tokens": 0, "items": []}
+{"sandbox": false, "fine_print": false, "coins": 1, "reroll_tokens": 0, "removal_tokens": 0, "essence_tokens": 0, "items": []}
 {"symbols1": ["coin", "coin", "coin", "coin", "coin"]}
 {"symbols2": ["coin", "coin", "coin", "coin", "coin"]}
 {"symbols3": ["coin", "coin", "coin", "coin", "coin"]}
@@ -29,7 +29,7 @@ Each "symbols" Array corresponds to a row of symbols in the slot machine. Since 
 Since we want to test the symbol we created in the [previous tutorial](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Tutorial:-Making-a-Custom-Symbol), we'll replace one of the coins with our symbol's `type`: `"cool_symbol"`
 
 ```
-{"sandbox": false, "coins": 1, "reroll_tokens": 0, "removal_tokens": 0, "essence_tokens": 0, "items": []}
+{"sandbox": false, "fine_print": false, "coins": 1, "reroll_tokens": 0, "removal_tokens": 0, "essence_tokens": 0, "items": []}
 {"symbols1": ["coin", "coin", "coin", "coin", "coin"]}
 {"symbols2": ["coin", "cool_symbol", "coin", "coin", "coin"]}
 {"symbols3": ["coin", "coin", "coin", "coin", "coin"]}
