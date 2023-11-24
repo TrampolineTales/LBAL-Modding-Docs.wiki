@@ -9,8 +9,11 @@ extends "res://Mod Data.gd"
 
 func _init():
 	mod_type = "group_addition"
+	display_name = ""
 	effects = []
 ```
+
+The `display_name` variable is just displayed in the Mods menu when the player is deciding if they want to toggle the group additions within the mod. `localized_names` can also be used.
 
 The `effects` array is where we'll declare which symbols will be added to which group. For example:
 
@@ -19,6 +22,7 @@ extends "res://Mod Data.gd"
 
 func _init():
 	mod_type = "group_addition"
+	display_name = "Group Additions"
 	effects = [{"human": ["apple", "cat"]}, {"organism": ["void_stone", "void_fruit"]}]
 ```
 
