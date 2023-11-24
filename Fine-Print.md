@@ -7,6 +7,7 @@ extends "res://Mod Data.gd"
 
 func _init():
 	mod_type = "fine_print"
+	display_name = ""
 	text = ""
 	effects = []
 ```
@@ -19,6 +20,7 @@ extends "res://Mod Data.gd"
 func _init():
 	mod_type = "fine_print"
 	difficulty = 0
+	display_name = "Fine Print #1"
 	for_items = true
 	relevant_type = ""
 	relevant_group = "item_pepper"
@@ -27,6 +29,8 @@ func _init():
 ```
 
 The `difficulty` variable determines if the fine print can appear on apartment floors lower than floor 15. If the `difficulty` is `1`, the fine print cannot appear on apartment floors lower than floor 15. 
+
+The `display_name` variable is just displayed in the Mods menu when the player is deciding if they want to toggle the fine print within the mod. `localized_names` can also be used.
 
 The `for_items` variable _must_ be set to `true` if our fine print affects items. The fine print will not function properly otherwise.
 
