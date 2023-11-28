@@ -9,7 +9,7 @@ The following is a list of every variable that can be modified with `value_to_ch
 | Int | reroll_value | The number of Reroll Tokens that the item gives each spin. Resets each spin. |
 | Int | removal_value | The number of Removal Tokens that the item gives each spin. Resets each spin. |
 | Int | essence_value | The number of Essence Tokens that the item gives each spin. Resets each spin. |
-| Int/Float | saved_value | Changing this value won't do anything unless there is an effect that uses `saved_value`. Some existing items already use this variable for their effects. |
+| Int/Float | saved_value | Changing this value won't do anything unless there is an effect that uses `saved_value`. Some existing items already use this variable for their effects. Can cause conflicts if modified by multiple different mods. `saved_values` should be used instead to avoid conflicts. |
 | Int | symbols_to_choose_from | The total symbols to choose from an `"add_tile"` email. |
 | Int | items_to_choose_from | The total items to choose from an `"add_item"` email. |
 | Int | extra_symbol_choices | The total additional `"add_tile"` emails that appear after a spin |
