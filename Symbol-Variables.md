@@ -11,7 +11,7 @@ The following is a list of every variable that can be modified with `value_to_ch
 | Float | value_multiplier | Changing this value will add to the symbol's multiplicative bonus value this spin. |
 | Int | permanent_bonus | Changing this value will make the symbol permanently give extra coins additively. |
 | Float | permanent_multiplier | Changing this value will make the symbol permanently give extra coins multiplicatively. |
-| Int/Float | saved_value | Changing this value won't do anything unless there is an effect that uses `saved_value`. Some existing symbols already use this variable for their effects. |
+| Int/Float | saved_value | Changing this value won't do anything unless there is an effect that uses `saved_value`. Some existing symbols already use this variable for their effects. Can cause conflicts if modified by multiple different mods. `saved_values` should be used instead to avoid conflicts. |
 | Bool | indestructible | The symbol cannot be destroyed if this is `true`. |
 | Bool | wildcarded | If `true`, the symbol will have the logic of the Wildcard symbol. |
 | Dictionary | pointing_directions | Changing this value will make the symbol point different directions for the purpose of `pointed_symbols`.<br>For example, `{"directions": ["NW", "W"]}` will make the symbol point Northwest and West. The possible directions are `"ALL"`, `"N"`, `"NE"`, `"E"`, `"SE"`, `"S"`, `"SW"`, `"W"`, and `"NW"` |
