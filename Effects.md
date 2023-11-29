@@ -25,6 +25,7 @@ Effects are Dictionaries that are assigned to Symbols and Items and trigger each
 | Bool | capsule_effect | `true` if an effect should have its `diff` multiplied in relation to `capsule_machine` and `capsule_machine_essence`. |
 | String | currency | If `value_to_change` is `"value_bonus"` or `"value_multiplier"`, the currency modified will be something other than Coins.<br>Accepted Varaibles: `"reroll_token"`/`"removal_token"`/`"essence_token"` |
 | String | item_to_destroy | The type of item to destroy if the effect triggers. |
+| String | [sfx_override](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Tutorial-1.8:-Sound-Effects) | The type of sound effect to play if the effect triggers. |
 | Array | tiles_to_add | An Array of symbols to add when the effect triggers.<br>Example: `"tiles_to_add": [{"type": "apple"}, {"type": "apple"}, {"group": "gem", "min_rarity": "rare"}, {"group": "hex"}]`<br>This will add 2 Apples, a symbol with the group of Gem with the Rarity of Rare or better, and and a symbol with the group of Hex when the effect triggers.<br>If you want to get a random previously destroyed symbol (like Time Capsule), add a string equal to "prev_destroyed_symbol" where you would normally put a dictionary. |
 | Array | items_to_add | An Array of items to add when the effect triggers. |
 | Array | emails_to_add | An Array of emails to add when the effect triggers.<br>Example: `"emails_to_add": [{"type": "add_item"}]`<br>This will add an email that allows the player to choose an item. |
