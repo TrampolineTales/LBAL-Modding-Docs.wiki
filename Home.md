@@ -33,7 +33,5 @@ The modding API currently supports the following:
 5. [Effects (Advanced Usage)](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Tutorial-1.5:-Effects-(Advanced-Usage))
 6. [Value Text](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Tutorial-1.6:-Value-Text)
 7. [Art](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Tutorial-1.7:-Art)
-
-#### Tutorial Series 2: More Modding Concepts:
-
-1. [Descriptions](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Tutorial-2.1:-Descriptions)
+8. [Sound Effects](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Tutorial-1.8:-Sound-Effects)
+9. [Descriptions](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Tutorial-1.9:-Descriptions)
