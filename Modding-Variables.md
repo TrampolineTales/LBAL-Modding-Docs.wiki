@@ -14,7 +14,6 @@ The following is a list of every variable that can be modified in a mod's script
 | String | rarity | Accepted Variables: `"common"`/`"uncommon"`/`"rare"`/`"very_rare"`/`"essence"`/`"none"` |
 | Array | values | Base values that can be accessed within `effects` and/or `description`.<br>If you don't mind hard-coding your variables, you can ignore this. |
 | Array | groups | The groups that an item or symbol belongs to for the purpose of `effects` and `description`. |
-| Array | sfx | The base names of sound effects that can be played when a symbol animates. |
 | Array | [effects](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Effects) | The array of effects that make up the logic of the symbol, item, email, or fine print. |
 
 ## Optional Variables
