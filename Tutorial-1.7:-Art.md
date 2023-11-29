@@ -13,3 +13,6 @@ We need to save this file in the `art` folder of our mod folder. We also need to
 And that's all we have to do!
 
 ![](https://raw.githubusercontent.com/TrampolineTales/LBAL-Modding-Docs/main/images/cool_symbol_art_working.png)
+
+In the next tutorial, we'll go over how to add sound effects to Cool Symbol:
+[Tutorial: Sound Effects](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Tutorial-1.8:-Sound-Effects)
