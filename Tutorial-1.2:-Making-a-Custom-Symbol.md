@@ -30,7 +30,6 @@ func _init():
 	values = []
 	rarity = "none"
 	groups = []
-	sfx = []
 	effects = [
 	{"comparisons": [{"a": "destroyed", "b": true}], "value_to_change": "value_bonus", "diff": 5},
 	{},
