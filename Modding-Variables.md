@@ -10,7 +10,7 @@ The following is a list of every variable that can be modified in a mod's script
 | String | type | An identifier for your symbol, item, or email. Make sure this is unique from your other mods!<br>If you assign `mod_type` to `"existing_symbol"` or `"existing_item"`, this value HAS to be the type of the symbol/item you're modifying/replacing |
 | String | display_name | The name of the mod that is displayed to the player.<br>Does not have to match the `type` variable. |
 | Int | value | The base number of coins that a symbol/item will give each spin (without any effects). |
-| String | description | The description of the mod's effects that are displayed to the player. |
+| String | [description](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Tutorial-1.9:-Descriptions) | The description of the mod's effects that are displayed to the player. |
 | String | rarity | Accepted Variables: `"common"`/`"uncommon"`/`"rare"`/`"very_rare"`/`"essence"`/`"none"` |
 | Array | values | Base values that can be accessed within `effects` and/or `description`.<br>If you don't mind hard-coding your variables, you can ignore this. |
 | Array | groups | The groups that an item or symbol belongs to for the purpose of `effects` and `description`. |
