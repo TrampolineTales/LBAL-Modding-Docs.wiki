@@ -46,7 +46,7 @@ Replacing "X" in `<group_X>` with a symbol or item group will make every sprite 
 
 #### Caveats
 
-Item groups need to have the prefix of `item_` here. For example, to display ever Pepper item, we can do the following: `"Dan's famous chili recipe:\n1. Add <group_item_pepper> and <last_item_pepper>.\n2. Stir in a pot?\n3. I dunno, I've never made chili. I admit it."` which will render like so:
+Item groups need to have the prefix of `item_` here. For example, to display every Pepper item, we can do the following: `"Dan's famous chili recipe:\n1. Add <group_item_pepper> and <last_item_pepper>.\n2. Stir in a pot?\n3. I dunno, I've never made chili. I admit it."` which will render like so:
 
 ![](https://raw.githubusercontent.com/TrampolineTales/LBAL-Modding-Docs/main/images/item_group_example.png)
 
