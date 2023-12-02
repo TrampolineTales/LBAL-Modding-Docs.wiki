@@ -69,7 +69,7 @@ Since Cool Symbol has the following effects...
 * Gives 25 coins on destruction: `{"comparisons": [{"a": "destroyed", "b": true}], "value_to_change": "value_bonus", "diff": 25}`
 * Destroys adjacent Coins: `{"effect_type": "adjacent_symbols", "comparisons": [{"a": "type", "b": "coin"}], "value_to_change": "destroyed", "diff": true, "anim": "bounce", "anim_targets": "adjacent_symbol"}`
 * Increases adjacent Cats' Permanent Bonus by 2: `{"effect_type": "adjacent_symbols", "comparisons": [{"a": "type", "b": "cat"}], "value_to_change": "permanent_bonus", "diff": 2, "anim": "circle", "anim_targets": "adjacent_symbol"}`
-* Increases its Permanent Multiplier 2 plus the number of times it has appeared: `{"value_to_change": "permanent_multiplier", "anim": "shake", "diff": {"starting_value": 2, "var_math": [{"+": "times_displayed"}]}}`
+* Increases its Permanent Multiplier by 2 plus the number of times it has appeared: `{"value_to_change": "permanent_multiplier", "anim": "shake", "diff": {"starting_value": 2, "var_math": [{"+": "times_displayed"}]}}`
 
 ...a good description for Cool Symbol would be as follows: `"Gives <icon_coin><color_FBF236>25<end> when <text_color_keyword>destroyed<end>. <text_color_keyword>Destroys<end> adjacent <icon_hover_coin>. Adjacent <icon_cat> permanently give <icon_coin><color_FBF236>2<end> more. Permanently gives <text_color_keyword>2x<end> more <icon_coin> plus <text_color_keyword>1x<end> more <icon_coin> for each appearance."`. This will render like so:
 
