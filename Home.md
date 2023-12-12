@@ -16,9 +16,10 @@ The modding API currently supports the following:
 2. Custom items
 3. Custom emails
 4. Custom fine print
-5. Modifications to existing symbols
-6. Modifications to existing items
-7. More to come!
+5. Custom apartment floors
+6. Modifications to existing symbols
+7. Modifications to existing items
+8. More to come!
 
 ## Where should I start?
 
