@@ -35,3 +35,8 @@ Effects are Dictionaries that are assigned to Symbols and Items and trigger each
 | Bool | last | If `true`, the effect will be executed after all other "normal" effects have been executed. |
 | Bool | push_front | If `true`, the effect will be executed before all other "normal" effects will be executed. |
 | Bool | unconditional | If `true`, the effect will apply to every symbol that appears in the affected symbols' `grid_position`. For example, this is used on symbols like Buffing Capsule or Golden Arrow to make them increase the value of symbols that are added during a spin. Cannot be used in combination with a `type` or `groups` comparison. Cannot be used on items. |
+| Bool | back_to_main_menu | If `true`, the email effect will force the player back to the main menu. Email-exclusive. |
+| Bool | unlock_next_floor | If `true` and on a modded apartment floor, the email effect will unlock the next floor. Email-exclusive. |
+| Bool | start_endless_mode | If `true`, the email effect will start endless mode. Email-exclusive. |
+| Bool | retry | If `true`, the email effect will restart the run from the beginning. Email-exclusive. |
+| Bool | start_bossfight | If `true`, the email effect will start the boss fight. Email-exclusive. |
