@@ -43,7 +43,6 @@ func _init():
 	rent_payments = 12
 	symbol_effects = []
 	item_effects = []
-
 ```
 
 Let's break down what each of these variables do.
