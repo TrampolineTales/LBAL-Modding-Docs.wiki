@@ -7,7 +7,7 @@ Effects are Dictionaries that are assigned to Symbols and Items and trigger each
 | Type | Variable | Notes |
 | ----------- | ----------- | ----------- |
 | Array | [comparisons](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Comparisons) | An Array of Dictionaries that must be true for the effect to trigger. |
-| String | [effect_type](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Effect-Types) | Determines multiple properties of the effect and which symbols or items the affect is added to.<br>Accepted Variables: `"self"`/`"adjacent_symbols"`/`"rand_adjacent_symbol"`/`"symbols"`/`"pointed_symbols"`/`"spend_removal_token"`/`"spend_reroll_token"`/`"skip"`/`"symbol_added"`/`"item_added"`/`"rent_paid"`/`"reverse_adjacent_symbol"`.<br>Defaults to `"self"`.  |
+| String | [effect_type](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Effect-Types) | Determines multiple properties of the effect and which symbols or items the affect is added to.<br>Accepted Variables: `"self"`/`"adjacent_symbols"`/`"rand_adjacent_symbol"`/`"same_rand_adjacent_symbol"`/`"symbols"`/`"pointed_symbols"`/`"spend_removal_token"`/`"spend_reroll_token"`/`"skip"`/`"symbol_added"`/`"item_added"`/`"rent_paid"`/`"reverse_adjacent_symbol"`.<br>Defaults to `"self"`.  |
 | String | value_to_change | The variable to modify with `diff` when the effect triggers. |
 | Multiple | diff | The value to modify `value_to_change` with when the effect triggers. |
 | String | anim | Determines the type of animation that the symbols will use.<br>Accepted Variables: `"circle"`/`"rotate"`/`"bounce"`/`"shake"` |
