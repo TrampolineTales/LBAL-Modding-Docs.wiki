@@ -20,4 +20,6 @@ The following is a list of every variable that can be modified with `value_to_ch
 | Int | extra_symbol_choices | The total additional `"add_tile"` emails that appear after a spin |
 | Int | extra_item_choices | The total additional `"add_item"` emails that appear after a spin. |
 | Int | spins_left | Modifying this variable will increase or decrease the total numbers of spins left before rent is due. |
+| Bool | forced_add | If `true`, the next `add_tile` email will not have the Skip button. Will not apply if the email is the last one before rent is due. |
+| Bool | forced_skip | If `true`, the next `add_tile` email will not have any symbols to choose from. Will not apply if the email is the last one before rent is due. |
 | Multiple | saved_values | Changes the number in the `saved_values` Array in the index position of the `"value_num"` in the effect.<br>For example, the following will increase the 7th value in the `saved_values` Array by `1`:<br>`{"value_to_change": "saved_values", "value_num": 6, "diff": 1}` |
