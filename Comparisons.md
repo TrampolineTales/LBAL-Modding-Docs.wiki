@@ -67,6 +67,7 @@ The following are variables that can be referenced in a comparison under the `"a
 | Int | extra_item_choices | Returns the number of extra item choice emails the player sees after paying rent. |
 | Int | symbols_to_choose_from | Returns the number of symbols the player can choose from in an email. |
 | Int | items_to_choose_from | Returns the number of items the player can choose from in an email. |
+| Bool | fighting_boss | Returns `true` if the boss fight is currently underway. |
 | Bool | dove_destroyed | Returns `true` if the symbol had its destruction prevented from another symbol. Cannot be used on Items. |
 | Bool | void_check | Returns `true` if a symbol is ever adjacent to 0 Empty symbols. Cannot be used on Items. |
 | Dictionary | counted_symbols | Returns the total number of displayed symbols (of the specified type).<br>Example: `{"a": {"counted_symbols": "coin"}, "b": 5, "greater_than": true}`<br>This comparison will be considered `true` if there are more than 5 displayed Coin symbols.<br>Symbols with the group `"eachother"` will have their `counted_symbols` value reduced by 1 (but will not be less than 0). |
