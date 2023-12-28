@@ -19,7 +19,6 @@ The modding API currently supports the following:
 5. Custom apartment floors
 6. Modifications to existing symbols
 7. Modifications to existing items
-8. More to come!
 
 ## Where should I start?
 
