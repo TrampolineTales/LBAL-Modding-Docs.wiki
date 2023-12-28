@@ -2,18 +2,15 @@
 
 A Group Addition mod is a quick way to mass-add a number of symbols to a group without having to create a new script file for every symbol we want to modify.
 
-In order to create a Group Addition mod, we need a file named `group_addition.gd` in our mod's `scripts` folder. The content of the file must be as follows:
+In order to create a Group Addition mod, we need a GD file in our mod's `scripts` folder. The content of the file must be as follows:
 
 ```
 extends "res://Mod Data.gd"
 
 func _init():
 	mod_type = "group_addition"
-	display_name = ""
 	effects = []
 ```
-
-The `display_name` variable is just displayed in the Mods menu when the player is deciding if they want to toggle the group additions within the mod. `localized_names` can also be used.
 
 The `effects` array is where we'll declare which symbols will be added to which group. For example:
 
