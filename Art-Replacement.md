@@ -19,7 +19,7 @@ thief.png
 eldritch_beast.png
 ```
 
-Note that Eldritch Creature needs to be named `eldritch_beast.png` as it -- and some other symbols/items -- have [slight caveats]() to the naming of their `type` variables.
+Note that Eldritch Creature needs to be named `eldritch_beast.png` as it -- and some other symbols/items -- have slight caveats to the naming of their `type` variables.
 
 And just like that, whatever great art we've created in the PNGs will replace the art for Gambler, Thief, and Eldritch Creature respectively!
 
