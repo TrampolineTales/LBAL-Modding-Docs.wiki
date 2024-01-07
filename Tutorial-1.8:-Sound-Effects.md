@@ -46,7 +46,7 @@ We can save the name of the `.wav` file as whatever we want, except for the fact
 
 The reason we have the "0" is in case we want to have variants of the sound effect that can play randomly. Like how the dice symbols actually have 10 different random variants of their "rolling" sound effect. If we have three different files named `hahaha0.wav`, `hahaha1.wav`, and `hahaha2.wav` the game will select one at random if we associate our symbol effect with the "hahaha" family of sound effects.
 
-In order to have one of our "hahaha" sound effects play during an effect with an animation, we just need to add the following to said effect: `"sfx_override": "hahaha"`. If we want to use a different modded sound effect or a sound effect that's in the base game, we just need to replace "hahaha" with a string of that sound effect family.
+In order to have one of our "hahaha" sound effects play during an effect with an animation, we just need to add the following to said effect: `"sfx_override": "hahaha"`. If we want to use a different modded sound effect or a sound effect that's in the base game, we just need to replace "hahaha" with a [string of that sound effect family](https://github.com/TrampolineTales/LBAL-Modding-Docs/wiki/Sound-Effect-Index).
 
 In the next tutorial, we'll go over how to add a description to Cool Symbol:
 
