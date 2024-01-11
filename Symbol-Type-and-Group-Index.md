@@ -4,6 +4,7 @@ The following is a list of every symbol that appears in the game, their displaye
 
 | type | display_name | groups |
 | ----------- | ----------- | ----------- |
+empty | Empty |  
 coin | Coin | piratelikes
 d5 | Five-Sided Die |  
 joker | Joker | organism, human, doglikes, funny
