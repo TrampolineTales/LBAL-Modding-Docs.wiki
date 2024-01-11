@@ -38,7 +38,9 @@ and `"shake"`
 
 ![](https://raw.githubusercontent.com/TrampolineTales/LBAL-Modding-Docs/main/images/shake_anim.gif)
 
-We'll make Cool Symbol bounce when it destroys an adjacent coin by updating our effects to look like this:
+There's also `"rand_texture_cycle"` and `"ordered_texture_cycle"` which can be used to cycle between other textures, like the Five-Sided Die and Golden Arrow symbols do, but that's beyond the scope of what we're doing right now.
+
+For now, we'll make Cool Symbol bounce when it destroys an adjacent coin by updating our effects to look like this:
 
 ```
 effects = [
