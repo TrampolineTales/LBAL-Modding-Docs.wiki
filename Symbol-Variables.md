@@ -15,7 +15,7 @@ The following is a list of every variable that can be modified with `value_to_ch
 | Bool | indestructible | The symbol cannot be destroyed if this is `true`. |
 | Bool | wildcarded | If `true`, the symbol will have the logic of the Wildcard symbol. |
 | Dictionary | pointing_directions | Changing this value will make the symbol point different directions for the purpose of `pointed_symbols`.<br>For example, `{"directions": ["NW", "W"]}` will make the symbol point Northwest and West. The possible directions are `"ALL"`, "RAND", `"N"`, `"NE"`, `"E"`, `"SE"`, `"S"`, `"SW"`, `"W"`, and `"NW"` |
-| Int | texture | The index number of the additional texture to change the symbol's texture to.<br>For example, `{"value_to_change": "texture", "diff": 5` on a symbol called "cool_symbol" will change the texture to `cool_symbol5.png` |
+| Int | texture | The index number of the additional texture to change the symbol's texture to.<br>For example, `{"value_to_change": "texture", "diff": 5}` on a symbol called "cool_symbol" will change the texture to `cool_symbol5.png` |
 | Int | symbols_to_choose_from | The total symbols to choose from an `"add_tile"` email. |
 | Int | items_to_choose_from | The total items to choose from an `"add_item"` email. |
 | Int | extra_symbol_choices | The total additional `"add_tile"` emails that appear after a spin |
