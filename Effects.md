@@ -23,6 +23,7 @@ Effects are Dictionaries that are assigned to Symbols and Items and trigger each
 | Array | forbidden_destroyed_items | An Array of Strings of items that cannot have been destroyed this game for the effect to trigger. |
 | Bool | target_self | If `true`, the `value_to_change`/`diff` will be applied to the source symbol. Even if the `effect_type` is not `"self"`  |
 | Bool | one_time | If `true`, the effect can only be applied to a symbol once per spin. Cannot be used on items. |
+| Bool | overwrite | If `true`, the `diff` will replace the `value_to_change` instead of being added to it. Only works if `diff` and `value_to_change` are numbers. |
 | Bool | capsule_effect | `true` if an effect should have its `diff` multiplied in relation to `capsule_machine` and `capsule_machine_essence`. |
 | String | currency | If `value_to_change` is `"value_bonus"` or `"value_multiplier"`, the currency modified will be something other than Coins.<br>Accepted Varaibles: `"reroll_token"`/`"removal_token"`/`"essence_token"` |
 | String | item_to_destroy | The type of item to destroy if the effect triggers. |
